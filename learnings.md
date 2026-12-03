@@ -1,5 +1,8 @@
 # Learnings (newest first)
 
+## 2026-12-04 — Ayush feedback
+- SFX were too loud over the voice in cases 001–003. Lowered SFX (1.2 → 0.65), music (0.11 → 0.08) and ducking under the voice (ratio 2 → 4). Voice must always be clearly heard.
+
 ## 2026-12-04 — launch
 - Started with 3 cases (001 steam engine, 002 Edison bulb, 003 Great Wall). No data yet.
 - Credits: ElevenLabs Starter (~30.9k/month, resets ~30 Dec). Plan: 2 videos/day, ~35 s scripts, 1 take, eleven_v4; flash only when credits would run out.
