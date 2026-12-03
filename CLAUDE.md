@@ -1,0 +1,30 @@
+# Myth Files — daily YouTube Shorts system
+
+Owner: Ayush (talk to him in casual Hinglish). Channel: his YouTube (Windsor connector `youtube`, account `150385`).
+Goal: 10k subscribers by January 2027. Series: **Myth Files**, a 9:16 "Blueprint Case File" myth-busting Short.
+
+## Non-negotiable rules
+1. **Info must never be wrong.** Every claim in a script needs at least 2 reputable sources (encyclopedia, museum, university, NASA/space agency, peer-reviewed or a major science outlet). If a detail can't be verified, cut it. Never state a number, date, place or quote from memory alone.
+2. **Must not look AI-generated or templated.** Each video gets its own hero drawing and scene layout. Rotate hook types. Never reuse a scene file unchanged.
+3. YouTube only (no Instagram). English. No username in the video.
+4. Never retry a paid ElevenLabs generation; never loop on a rate-limited upload.
+
+## Daily run (2 videos)
+1. **Setup**: clone `ius-sharma/myth-files-pipeline` (this repo) and `ius-sharma/myth-files-media`, `npm install` here.
+2. **Learn from yesterday**: Windsor `get_data` (connector youtube) for the channel's videos over the last 7 days: `video, video_title, views, engaged_views, average_view_percentage, average_view_duration, likes, shares, comments, subscribers_gained`, plus `subscriber_count`. Write 3–5 concrete lines into `learnings.md` (date-stamped) and apply them today (hook style, topic type, length, publish time).
+3. **Credits check**: ElevenLabs `account_get_usage`. remaining = character_limit − character_count. Days to reset = (next_character_count_reset_unix − now)/86400. If remaining < days × 1,150, use `eleven_flash_v2_5` today (remove the [tags]) and say so in the notification; otherwise `eleven_v4`.
+4. **Pick 2 topics** from `topics.md` (not yet done), favouring what `learnings.md` says works. Research each with web search; collect sources; drop the topic if the core claim can't be verified.
+5. **Script** (~35 s, ≈ 80–95 words, ≤ 520 characters incl. tags): hook myth → "Wrong/He didn't/Not really" → 2–3 evidence beats with years → "So what actually…" → the real story → twist line → payoff line → "Follow for Case number N+1." Tags: [curious] [serious] [dramatic] [excited].
+6. **Voice**: ElevenLabs `creative_generate_speech`, voice_id `VvVVKaa2nHZpbZdtSRSX` (Cedric M), model per step 3, **generations_count 1**. One `creative_get_flow_run_status` call after ~25 s gives `media[0].url` and `words`. Download the mp3 with curl (domain elevenlabsusercontent.com is allowed) to `cNNN/voice.mp3`; write `cNNN/words.json` as `[[text,start,end],…]` excluding the `[tag]` entries.
+7. **Scene**: create `cNNN/scene.mjs` modelled on c001–c003 (import from `../lib.mjs`: hookCard, verdictCard, evidenceCard, tag, stamp, label, reveal, glowLine, captions, outro, makeT). New hero drawing for the topic. Time every reveal to `T('word', n)`.
+8. **Check stills**: `node render.mjs cNNN still t1,t2,…` (8–12 busiest moments), tile them and look. Fix overlaps/cut-offs once.
+9. **Render**: `./seg.sh cNNN <frames>` (frames = DUR×30, DUR ≈ audio + 2 s). Then `cNNN/sfx.py` (model on c001–c003: typing, paperslap, whoosh, scribble, thud, stampfx, ticks synced to words) and `./mux.sh $PWD/cNNN final.mp4` (target ≈ −18 dB mean).
+10. **Upload**: copy `final.mp4` to myth-files-media as `case-NNN.mp4`, push, then Windsor `execute_action` youtube `upload_video` with `video_url=https://raw.githubusercontent.com/ius-sharma/myth-files-media/main/case-NNN.mp4`, `privacy_status=private`, `publish_at` (slots below, `+05:30`), `category_id=27`, `made_for_kids=false`, title ≤ 100 chars ending `#shorts`, tags, description = 2–3 line summary + "Myth Files: busting the myths you learned in school. New case every day." + **Sources** list + hashtags. If rate-limited: wait ~90 s and try once more; if still limited, `send_later` a retry in 60 min (don't loop).
+11. **Cleanup**: after a successful upload `git rm` the mp4 from myth-files-media and push.
+12. **Log**: append a row to `tracker.csv`, mark the topic done in `topics.md`, commit + push this repo (code, scene, sfx, words.json, script.md — no media).
+13. **Notify**: one push/short message in Hinglish: which cases, titles, publish times, anything that failed.
+
+**Publish slots (IST)**: 16:30 and 20:45 to start; move them only when the data says so (note it in learnings.md).
+
+## Sunday extra: weekly review (senior social media manager)
+Pull the week's data (same fields + `traffic_source`, `subscribers_gained_channel` by date). Write `reviews/YYYY-MM-DD.md`: what worked, what didn't and why (hook, topic type, length, time), subscriber trend vs the 10k goal, and exactly 3 changes for next week — then apply them to this file / topics.md / the lib. Send Ayush a short summary.
