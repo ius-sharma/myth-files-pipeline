@@ -5,3 +5,9 @@
 - Credits: ElevenLabs Starter (~30.9k/month, resets ~30 Dec). Plan: 2 videos/day, ~35 s scripts, 1 take, eleven_v4; flash only when credits would run out.
 - YouTube upload via Windsor got rate-limited after 2 uploads within ~10 min: space uploads out (≥ 30–60 min apart) and do them early in the run.
 - First-day scripts were 41–47 s; target is ~35 s from now on.
+
+## 2026-12-04 — instagram-agent-skill check on case 001
+- Hook "You were taught that James Watt invented the steam engine." scored 38 (WEAK, frontload 0); "Great Wall … Right?" scored 58. Hooks need the claim in the first words and ≤ 8 words.
+- detect.py: 66.5 REVIEW, weakest = burstiness (all sentences similar length). Mix very short and long lines.
+- beats.py: 9.4 s over a 35 s target, 3 beats > 4 s, no loop ending. Add a loop word, split long beats.
+- Visual safe zone: keep the right 230 px clear (Shorts action rail); cards currently reach x≈930.
