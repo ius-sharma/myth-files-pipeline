@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-05 — first numbers (Buffer metrics, 5 Dec 07:47 UTC)
+- Case 003 (Great Wall, "Can you see X from space?" question title, 21:45 IST) got 248 views vs 114 (001 steam engine, 16:30) and 74 (002 Edison, 19:15). The everyday "can you see / is it true" science myth beat the "who really invented" history myths: favour science and body myths with a visual payoff this week.
+- Evening slot did best so far; today's single case goes at 20:45 IST.
+- Windsor's YouTube analytics only returns the older tech Shorts on this channel, not the Myth Files cases, so read performance from Buffer post metrics until Windsor catches up.
+- Credits are tight (23.4k left for 25 days): Flash today. Flash Cedric still reads slowly: an 82-word script came out at 41 s, so aim for ~70 words on Flash.
+- This thread's network blocks elevenlabsusercontent.com, so the mp3 download failed here; the voice had to come in another way.
+
 ## 2026-12-04 — Ayush feedback
 - SFX were too loud over the voice in cases 001–003. Lowered SFX (1.2 → 0.65), music (0.11 → 0.08) and ducking under the voice (ratio 2 → 4). Voice must always be clearly heard.
 
