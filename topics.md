@@ -23,7 +23,7 @@ Mark done as `- [x] … (case NNN)`.
 - [ ] Goldfish have a 3-second memory
 - [ ] Bats are blind
 - [ ] Bulls hate the colour red
-- [ ] Lightning never strikes the same place twice
+- [x] Lightning never strikes the same place twice (case 004)
 - [ ] Chameleons change colour to camouflage
 - [ ] Shaving makes hair grow back thicker
 - [ ] Cracking knuckles causes arthritis
