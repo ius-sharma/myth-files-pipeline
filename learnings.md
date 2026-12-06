@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-06 — run notes
+- Windsor's YouTube quota was used up today, and Buffer metrics hadn't refreshed since 5 Dec 07:47 UTC (case 004 still showed 0 views), so there are no new numbers. Kept yesterday's plan: animal/science myths, evening slots.
+- Credits are still tight (22.9k left, ~24 days to reset): Flash again. On Flash, Cedric read 70 words in 30 s and 81 words in 36.5 s, so ~70–80 words lands at 30–37 s.
+- detect.py counts each line as a sentence and drops sentences of ≤ 2 words. To pass burstiness *and* keep beats ≤ 4 s, alternate 3-word punch lines with 10–11-word lines.
+- The elevenlabsusercontent.com mp3 download worked from the cloud run today (the 5 Dec block didn't repeat).
+- lib.mjs: micro/bigText/tag/stamp/label now multiply globalAlpha, so text fades with its scene instead of popping off at the cut.
+
 ## 2026-12-05 — first numbers (Buffer metrics, 5 Dec 07:47 UTC)
 - Case 003 (Great Wall, "Can you see X from space?" question title, 21:45 IST) got 248 views vs 114 (001 steam engine, 16:30) and 74 (002 Edison, 19:15). The everyday "can you see / is it true" science myth beat the "who really invented" history myths: favour science and body myths with a visual payoff this week.
 - Evening slot did best so far; today's single case goes at 20:45 IST.

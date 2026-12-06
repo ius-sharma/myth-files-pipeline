@@ -7,6 +7,19 @@ Mark done as `- [x] … (case NNN)`.
 - [x] James Watt invented the steam engine (case 001)
 - [x] Edison invented the light bulb (case 002)
 - [x] The Great Wall is visible from space (case 003)
+- [x] Lightning never strikes the same place twice (case 004)
+- [x] Goldfish have a 3-second memory (case 005)
+- [x] Bats are blind (case 006)
+
+## Science & body (priority this week: everyday science/animal myths with a visual payoff)
+- [ ] Humans use only 10% of their brain
+- [ ] Bulls hate the colour red
+- [ ] Chameleons change colour to camouflage
+- [ ] Shaving makes hair grow back thicker
+- [ ] Cracking knuckles causes arthritis
+- [ ] Sugar makes kids hyperactive
+- [ ] Ostriches bury their heads in the sand
+- [ ] Diamonds are made from coal
 
 ## Inventions & history
 - [ ] Newton discovered gravity when an apple hit his head
@@ -17,16 +30,3 @@ Mark done as `- [x] … (case NNN)`.
 - [ ] Marie Antoinette said "Let them eat cake"
 - [ ] Shah Jahan cut off the Taj Mahal workers' hands (India-relevant legend)
 - [ ] Alexander Graham Bell was the only inventor of the telephone
-
-## Science & body
-- [ ] Humans use only 10% of their brain
-- [ ] Goldfish have a 3-second memory
-- [ ] Bats are blind
-- [ ] Bulls hate the colour red
-- [x] Lightning never strikes the same place twice (case 004)
-- [ ] Chameleons change colour to camouflage
-- [ ] Shaving makes hair grow back thicker
-- [ ] Cracking knuckles causes arthritis
-- [ ] Sugar makes kids hyperactive
-- [ ] Ostriches bury their heads in the sand
-- [ ] Diamonds are made from coal

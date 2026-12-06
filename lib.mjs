@@ -64,7 +64,7 @@ export function reveal(p, y0, y1, fn, x0 = 0, x1 = W) {
   if (p < 1) { x.save(); const g = x.createLinearGradient(0, yy - 30, 0, yy); g.addColorStop(0, 'rgba(160,210,255,0)'); g.addColorStop(1, 'rgba(200,230,255,0.35)'); x.fillStyle = g; x.fillRect(x0, yy - 30, x1 - x0, 30); x.restore(); }
 }
 export function label(txt, lx, ly, px, py, dir = 'left', a = 1) {
-  if (a <= 0) return; x.save(); x.globalAlpha = a;
+  if (a <= 0) return; x.save(); x.globalAlpha *= a;
   glowLine(() => { x.lineWidth = 1.5; x.beginPath(); x.moveTo(px, py); x.lineTo(lx, ly); x.lineTo(lx + (dir === 'left' ? 60 : -60), ly); x.stroke(); x.beginPath(); x.arc(px, py, 6, 0, 7); x.stroke(); });
   x.font = '26px PM'; x.fillStyle = LINE; x.textAlign = dir; x.fillText(txt, lx + (dir === 'left' ? 70 : -70), ly + 9); x.restore();
 }
@@ -77,14 +77,14 @@ export function paper(cx, cy, w, h, rot = 0, a = 1) {
 export function typed(str, t, t0, cps = 28) { const n = Math.floor((t - t0) * cps); return n <= 0 ? '' : str.slice(0, n); }
 export function stamp(txt, cx, cy, size, rot, t, t0) {
   const p = P(t, t0, t0 + 0.18); if (p <= 0) return; const sc = lerp(2.2, 1, eio(p));
-  x.save(); x.globalAlpha = p * 0.93; x.translate(cx, cy); x.rotate(rot); x.scale(sc, sc); x.font = `${size}px BC8`; const tw = x.measureText(txt).width;
+  x.save(); x.globalAlpha *= p * 0.93; x.translate(cx, cy); x.rotate(rot); x.scale(sc, sc); x.font = `${size}px BC8`; const tw = x.measureText(txt).width;
   x.strokeStyle = RED; x.lineWidth = size * 0.07; rr(-tw / 2 - size * 0.25, -size * 0.72, tw + size * 0.5, size * 1.0, 8); x.stroke(); x.fillStyle = RED; x.textAlign = 'center'; x.fillText(txt, 0, size * 0.12);
   x.globalCompositeOperation = 'destination-out'; const r = rng(77); for (let i = 0; i < 260; i++) { x.fillStyle = `rgba(0,0,0,${0.3 + r() * 0.6})`; x.beginPath(); x.arc((r() - .5) * (tw + size * .5), (r() - .7) * size, r() * 4, 0, 7); x.fill(); }
   x.restore();
 }
 export function shake(t, hits, amp = 16) { let sx = 0, sy = 0; for (const h of hits) { const d = t - h; if (d > 0 && d < 0.35) { const e = (1 - d / 0.35) ** 2 * amp; sx += Math.sin(d * 95 + h) * e; sy += Math.cos(d * 80 + h * 2) * e; } } x.translate(sx, sy); }
-export function bigText(txt, cx, cy, size, a = 1, col = LINE, font = 'BC8') { if (a <= 0) return; x.save(); x.globalAlpha = a; x.font = `${size}px ${font}`; x.textAlign = 'center'; x.fillStyle = col; x.shadowColor = 'rgba(0,10,40,0.5)'; x.shadowBlur = 16; x.fillText(txt, cx, cy); x.restore(); }
-export function micro(txt, cx, cy, a = 1, col = 'rgba(234,242,255,0.75)', size = 24, align = 'center') { if (a <= 0) return; x.save(); x.globalAlpha = a; x.font = `${size}px PM`; x.textAlign = align; x.fillStyle = col; x.fillText(txt, cx, cy); x.restore(); }
+export function bigText(txt, cx, cy, size, a = 1, col = LINE, font = 'BC8') { if (a <= 0) return; x.save(); x.globalAlpha *= a; x.font = `${size}px ${font}`; x.textAlign = 'center'; x.fillStyle = col; x.shadowColor = 'rgba(0,10,40,0.5)'; x.shadowBlur = 16; x.fillText(txt, cx, cy); x.restore(); }
+export function micro(txt, cx, cy, a = 1, col = 'rgba(234,242,255,0.75)', size = 24, align = 'center') { if (a <= 0) return; x.save(); x.globalAlpha *= a; x.font = `${size}px PM`; x.textAlign = align; x.fillStyle = col; x.fillText(txt, cx, cy); x.restore(); }
 export function outro(t, t0, nextCase) {
   const a = eo(P(t, t0, t0 + 0.4)); if (a <= 0) return;
   paper(540, 1000, 700, 300, -0.02, a);
@@ -127,5 +127,5 @@ export function evidenceCard(cy, rot, ex, yr, who, lines, a, icon) {
   x.font = '32px CPB'; x.fillText(who, -150, -36); x.font = '28px CP'; x.fillStyle = '#3A4256'; lines.forEach((l, i) => x.fillText(l, -150, 8 + i * 36));
   if (icon) icon(); x.restore();
 }
-export function tag(txt, x0, y0, a, col = RED) { if (a <= 0) return; x.save(); x.globalAlpha = a; x.font = '34px BC8'; const w = x.measureText(txt).width + 40; x.translate(-(1 - a) * 200, 0); x.fillStyle = col; rr(x0, y0, w, 64, 8); x.fill(); x.fillStyle = '#fff'; x.textAlign = 'left'; x.fillText(txt, x0 + 20, y0 + 45); x.restore(); }
+export function tag(txt, x0, y0, a, col = RED) { if (a <= 0) return; x.save(); x.globalAlpha *= a; x.font = '34px BC8'; const w = x.measureText(txt).width + 40; x.translate(-(1 - a) * 200, 0); x.fillStyle = col; rr(x0, y0, w, 64, 8); x.fill(); x.fillStyle = '#fff'; x.textAlign = 'left'; x.fillText(txt, x0 + 20, y0 + 45); x.restore(); }
 export function makeT(words) { const norm = s => s.toLowerCase().replace(/[^a-z0-9'-]/g, ''); return (w, n = 1) => { let c = 0; for (const [txt, s] of words) if (norm(txt) === w && ++c === n) return s; throw new Error('word ' + w + n); }; }
