@@ -1,5 +1,13 @@
 # Learnings (newest first)
 
+## 2026-12-07 — Buffer metrics + run notes
+- Case 004 (lightning, 20:45) reached 246 views / 3 likes after ~17 h (Buffer, 6 Dec 08:48 UTC), level with 003 (248). Both are science-myth question titles in the evening; the history cases had 74-114. Stayed with science/body/animal and question titles.
+- Cases 005 and 006 still show 0 views only because Buffer last refreshed them minutes after posting. Not a result; read them tomorrow.
+- Windsor not queried today: Buffer had the per-case numbers.
+- Credits: 22.0k left for ~23 days, so Flash again (935 credits for both cases).
+- Flash Cedric read 82 words in 38 s and 80 in 35 s; years and big numbers are slow. Aim for ~72 words when a script has several numbers.
+- "The muleta is red to hide blood" is widely repeated, but Snopes found no evidence. Cut it: check popular "real reasons" as hard as the myth.
+
 ## 2026-12-06 — run notes
 - Windsor's YouTube quota was used up today, and Buffer metrics hadn't refreshed since 5 Dec 07:47 UTC (case 004 still showed 0 views), so there are no new numbers. Kept yesterday's plan: animal/science myths, evening slots.
 - Credits are still tight (22.9k left, ~24 days to reset): Flash again. On Flash, Cedric read 70 words in 30 s and 81 words in 36.5 s, so ~70–80 words lands at 30–37 s.

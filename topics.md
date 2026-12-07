@@ -10,13 +10,13 @@ Mark done as `- [x] … (case NNN)`.
 - [x] Lightning never strikes the same place twice (case 004)
 - [x] Goldfish have a 3-second memory (case 005)
 - [x] Bats are blind (case 006)
+- [x] Cracking knuckles causes arthritis (case 007)
+- [x] Bulls hate the colour red (case 008)
 
 ## Science & body (priority this week: everyday science/animal myths with a visual payoff)
 - [ ] Humans use only 10% of their brain
-- [ ] Bulls hate the colour red
 - [ ] Chameleons change colour to camouflage
 - [ ] Shaving makes hair grow back thicker
-- [ ] Cracking knuckles causes arthritis
 - [ ] Sugar makes kids hyperactive
 - [ ] Ostriches bury their heads in the sand
 - [ ] Diamonds are made from coal
