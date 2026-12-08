@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-08 — Buffer metrics + run notes
+- Best case so far: 005 goldfish (20:45, 32 s) with 505 views / 4 likes; 006 bats (16:30, 39 s) has 366 / 4; 004 lightning is at 264 (Buffer, 7 Dec 10:20 UTC). Animal myths lead, so both of today's cases are animals.
+- 007 and 008 show 0 only because Buffer last refreshed them minutes after posting. Read them tomorrow. Windsor not queried.
+- Credits: 15.2k left before today's run with ~22 days to reset. About 5.8k more went than the two cases on 7 Dec cost (935), so something else is using the account. Today cost 1,011. At ~1,000/day the rest lasts ~14 days.
+- Flash Cedric read 83 words in 35.4 s but 84 words in 41.6 s when the script had a year, numbers and long words. 010 was sped up 1.07x (voice and word times).
+- Captions: 5 long words can wrap to 3 lines and hit the art below. Use buildPhrases(words, 4) for scripts with long words.
+
 ## 2026-12-07 — Buffer metrics + run notes
 - Case 004 (lightning, 20:45) reached 246 views / 3 likes after ~17 h (Buffer, 6 Dec 08:48 UTC), level with 003 (248). Both are science-myth question titles in the evening; the history cases had 74-114. Stayed with science/body/animal and question titles.
 - Cases 005 and 006 still show 0 views only because Buffer last refreshed them minutes after posting. Not a result; read them tomorrow.
