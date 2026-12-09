@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-09 — Buffer metrics + Windsor + run notes
+- 008 bulls (20:45, negative-command hook "Stop blaming red") is the best case yet: 1,088 views / 20 likes in ~21 h (Buffer, 8 Dec 12:16 UTC). 007 knuckles (16:30) 565 / 12. Body and animal myths with a "do X really Y?" title keep winning; 012 reuses the negative-command hook at 20:45.
+- Windsor now lists the Myth Files cases (up to 006, nothing for 007+ yet): average view % is 55–63% for 001–003 but 43–48% for 004–006, and 005 goldfish (32 s) only kept ~18 s. More views, weaker retention: get to the first visual payoff by ~10 s.
+- Subscribers still trickle (Windsor: +2 from 004, +1 from 006). The 20:45 slot leads on views, so it gets the stronger topic of the day.
+- Credits: 12.4k left with ~21 days to reset, so Flash again. Today cost 817 (419 + 398). Flash Cedric: 73 words = 36.2 s, 69 words = 32.8 s, with 2 years each.
+- No video ids for 007/008 yet (Buffer doesn't return them; Windsor lags). Fill them in on a later run.
+
 ## 2026-12-08 — Buffer metrics + run notes
 - Best case so far: 005 goldfish (20:45, 32 s) with 505 views / 4 likes; 006 bats (16:30, 39 s) has 366 / 4; 004 lightning is at 264 (Buffer, 7 Dec 10:20 UTC). Animal myths lead, so both of today's cases are animals.
 - 007 and 008 show 0 only because Buffer last refreshed them minutes after posting. Read them tomorrow. Windsor not queried.
