@@ -16,12 +16,15 @@ Mark done as `- [x] … (case NNN)`.
 - [x] Chameleons change colour to camouflage (case 010)
 - [x] Shaving makes hair grow back thicker (case 011)
 - [x] Humans use only 10% of their brain (case 012)
+- [x] Sugar makes kids hyperactive (case 013)
+- [x] Dogs see only in black and white (case 014)
 
 ## Science & body (priority this week: everyday science/animal myths with a visual payoff)
-- [ ] Sugar makes kids hyperactive
+- [ ] Swallowed gum stays in your stomach for 7 years (body; check 2 sources)
+- [ ] Cats always land on their feet (animal)
+- [ ] You lose most of your body heat through your head (body)
 - [ ] Diamonds are made from coal
 - [ ] Touching a baby bird makes its parents abandon it (animal; Cornell/SciAm say myth, but few numbers: needs a study with figures)
-- [ ] Dogs see only in black and white (animal; colour vision like the bulls case)
 
 ## Inventions & history
 - [ ] Newton discovered gravity when an apple hit his head

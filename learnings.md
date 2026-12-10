@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-10 — Windsor + Buffer metrics + run notes
+- Windsor now has ids up to 008: 008 bulls is the clear leader (1,091 views, 67% average view, 28 s watched, +2 subs). 007 knuckles 563 views but only 48%. Bulls had a moving visual (charging bull, flags) every 3-4 s: keep that pace.
+- Buffer (9 Dec 13:57 UTC): 009 ostrich 1,020 views / 17 likes (16:30), 011 shaving 730 / 12 after only ~3 h (16:30), 010 chameleon 282 / 2 (20:45). The 16:30 slot is not weaker: topic decides. Everyday body/animal myths with one clean visual win; study-heavy, abstract ones (chameleon lineages) lose.
+- Applied today: 013 sugar (everyday parenting/body, 16:30) and 014 dog colour vision (same family as bulls, 20:45), both built around one simple visual (a relabelled gauge; you-vs-dog view).
+- Credits: 8,734 left with ~20 days to reset, so Flash again; today cost 882 (452 + 430). At ~880/day the rest runs out around 19-20 Dec, ~10 days before the 30 Dec reset. Either 1 case/day from ~16 Dec, shorter scripts (~65 words), or a top-up.
+- Flash Cedric: 76 words with 2 years = 38.5 s, 80 words = 34.1 s (short words). Years cost ~1.2 s each.
+
 ## 2026-12-09 — Buffer metrics + Windsor + run notes
 - 008 bulls (20:45, negative-command hook "Stop blaming red") is the best case yet: 1,088 views / 20 likes in ~21 h (Buffer, 8 Dec 12:16 UTC). 007 knuckles (16:30) 565 / 12. Body and animal myths with a "do X really Y?" title keep winning; 012 reuses the negative-command hook at 20:45.
 - Windsor now lists the Myth Files cases (up to 006, nothing for 007+ yet): average view % is 55–63% for 001–003 but 43–48% for 004–006, and 005 goldfish (32 s) only kept ~18 s. More views, weaker retention: get to the first visual payoff by ~10 s.
