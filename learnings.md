@@ -1,5 +1,9 @@
 # Learnings (newest first)
 
+## 2026-12-10 — Nate Gaffney breakdown (Creative Mode) → growth playbook
+- His growth came from one format (people "mirror" Reels, ~95% of views), one hook family (21 uses, 60% of views), a two-exit close, a series line, and re-shooting 5× winners within days while cutting how-tos. Figures are the breakdown author's own and unverified.
+- Added to CLAUDE.md as the growth playbook: mirror myths first, lock a hook family after ~2 weeks of tests, two-exit close instead of "Follow for Case N", "This is Myth Files." in the first 5 s, remake ≥ 5× winners within 7 days, drop < 1× categories, milestone Shorts at 1K/5K.
+
 ## 2026-12-10 — Windsor + Buffer metrics + run notes
 - Windsor now has ids up to 008: 008 bulls is the clear leader (1,091 views, 67% average view, 28 s watched, +2 subs). 007 knuckles 563 views but only 48%. Bulls had a moving visual (charging bull, flags) every 3-4 s: keep that pace.
 - Buffer (9 Dec 13:57 UTC): 009 ostrich 1,020 views / 17 likes (16:30), 011 shaving 730 / 12 after only ~3 h (16:30), 010 chameleon 282 / 2 (20:45). The 16:30 slot is not weaker: topic decides. Everyday body/animal myths with one clean visual win; study-heavy, abstract ones (chameleon lineages) lose.

@@ -1,5 +1,7 @@
 # Topic backlog
 
+Priority (growth playbook): 1) sibling/Part 2 of any case at ≥ 5× median in the last 7 days, 2) mirror myths the viewer believes or does daily (body, habits, food, pets, kids, school facts), 3) everything else.
+
 Candidates only: every claim still has to be verified with 2+ reputable sources on the day. Drop any that can't be.
 Mark done as `- [x] … (case NNN)`.
 
