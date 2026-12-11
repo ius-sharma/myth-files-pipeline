@@ -129,3 +129,36 @@ export function evidenceCard(cy, rot, ex, yr, who, lines, a, icon) {
 }
 export function tag(txt, x0, y0, a, col = RED) { if (a <= 0) return; x.save(); x.globalAlpha *= a; x.font = '34px BC8'; const w = x.measureText(txt).width + 40; x.translate(-(1 - a) * 200, 0); x.fillStyle = col; rr(x0, y0, w, 64, 8); x.fill(); x.fillStyle = '#fff'; x.textAlign = 'left'; x.fillText(txt, x0 + 20, y0 + 45); x.restore(); }
 export function makeT(words) { const norm = s => s.toLowerCase().replace(/[^a-z0-9'-]/g, ''); return (w, n = 1) => { let c = 0; for (const [txt, s] of words) if (norm(txt) === w && ++c === n) return s; throw new Error('word ' + w + n); }; }
+
+// ---------- series card ("This is Myth Files.") — same look every episode ----------
+export function seriesCard(t, t0, t1, caseNo) {
+  const a = eo(P(t, t0 - 0.15, t0 + 0.2)) * (1 - P(t, t1, t1 + 0.3)); if (a <= 0) return;
+  x.save(); x.globalAlpha = a;
+  x.fillStyle = 'rgba(6,18,44,0.55)'; x.fillRect(0, 0, W, H);
+  const sl = (1 - eo(P(t, t0 - 0.15, t0 + 0.25))) * -60; x.translate(450, 900 + sl);
+  x.fillStyle = '#D9C9A3'; rr(-330, -170, 220, 56, 8); x.fill();
+  x.font = '28px CPB'; x.fillStyle = INK; x.textAlign = 'left'; x.fillText(caseNo, -312, -132);
+  paper(0, 0, 680, 260, 0, 1);
+  x.textAlign = 'center'; x.font = '132px BC8'; x.fillStyle = INK; x.fillText('MYTH FILES', 0, 48);
+  x.fillStyle = RED; x.fillRect(-250 * eo(P(t, t0 + 0.1, t0 + 0.45)), 78, 500 * eo(P(t, t0 + 0.1, t0 + 0.45)), 8);
+  x.restore();
+}
+// ---------- two-exit close: "If you just learned it, welcome" + "Send this to someone who still believes it" ----------
+export function twoExit(t, tWelcome, tSend, caseNo) {
+  const a = eo(P(t, tWelcome - 0.2, tWelcome + 0.2)); if (a <= 0) return;
+  x.save(); x.globalAlpha = a;
+  paper(450, 900, 700, 250, -0.02, 1);
+  x.save(); x.translate(450, 900); x.rotate(-0.02); x.textAlign = 'center';
+  x.font = '28px CPB'; x.fillStyle = '#8A2A22'; x.fillText('JUST LEARNED IT?', 0, -60);
+  x.font = '74px BC8'; x.fillStyle = INK; x.fillText('WELCOME TO MYTH FILES', 0, 20);
+  const sp = eb(P(t, tWelcome + 0.6, tWelcome + 0.95)); if (sp > 0) { x.save(); x.translate(0, 80); x.scale(sp, sp); x.fillStyle = RED; rr(-130, -30, 260, 60, 30); x.fill(); x.font = '32px BC8'; x.fillStyle = '#fff'; x.fillText('SUBSCRIBE', 0, 11); x.restore(); }
+  x.restore();
+  const b = eo(P(t, tSend - 0.2, tSend + 0.25)); if (b > 0) { x.save(); x.globalAlpha = a * b; x.translate((1 - b) * 300, 0);
+    paper(450, 1230, 700, 200, 0.02, 1); x.translate(450, 1230); x.rotate(0.02);
+    // paper plane
+    const fl = P(t, tSend + 0.3, tSend + 1.4); x.save(); x.translate(-250 + fl * 40, -10 - fl * 20); x.rotate(-0.25); x.fillStyle = '#4D7CFF'; x.beginPath(); x.moveTo(-40, 0); x.lineTo(44, -26); x.lineTo(8, 30); x.closePath(); x.fill(); x.fillStyle = '#2F57D6'; x.beginPath(); x.moveTo(44, -26); x.lineTo(-4, 8); x.lineTo(8, 30); x.closePath(); x.fill(); x.restore();
+    x.textAlign = 'left'; x.font = '26px CPB'; x.fillStyle = '#8A2A22'; x.fillText('SEND THIS TO', -170, -30);
+    x.font = '46px BC8'; x.fillStyle = INK; x.fillText('SOMEONE WHO STILL', -170, 22); x.fillText('BELIEVES IT', -170, 68);
+    x.restore(); }
+  x.restore();
+}

@@ -20,12 +20,16 @@ Mark done as `- [x] … (case NNN)`.
 - [x] Humans use only 10% of their brain (case 012)
 - [x] Sugar makes kids hyperactive (case 013)
 - [x] Dogs see only in black and white (case 014)
+- [x] You lose most of your body heat through your head (case 015)
+- [x] Swallowed gum stays in your stomach for 7 years (case 016)
 
 ## Science & body (priority this week: everyday science/animal myths with a visual payoff)
-- [ ] Swallowed gum stays in your stomach for 7 years (body; check 2 sources)
 - [ ] Cats always land on their feet (animal)
-- [ ] You lose most of your body heat through your head (body)
 - [ ] Diamonds are made from coal
+- [ ] Shaving Part 2 sibling: plucking grey hair makes more grow back (body mirror; same family as 011, the top case)
+- [ ] Reading in dim light ruins your eyes (body mirror)
+- [ ] You must wait 30 minutes after eating before swimming (habit mirror)
+- [ ] Cracking a window / cold weather gives you a cold (body mirror)
 - [ ] Touching a baby bird makes its parents abandon it (animal; Cornell/SciAm say myth, but few numbers: needs a study with figures)
 
 ## Inventions & history

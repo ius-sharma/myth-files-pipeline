@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-11 — Windsor + Buffer metrics + run notes
+- Windsor now has ids for 009 (v7Agy2Fv5K8, 1,021 views, 54%) and 010 (24fQo1IvGp0, 279, 50%). Myth Files median over 001–012 ≈ 373 views; no case is at 5× yet (top: 011 shaving 1,119 ≈ 3.0×, 008 bulls 1,106, 009 ostrich 1,021). Bottom: 002 Edison 111, 001 Watt 134 (history) and 012 brain 277, 010 chameleon 279 (abstract).
+- Buffer (10 Dec 16:01 UTC): 011 shaving 1,119 / 12 likes is the best case, and it's a pure body mirror at 16:30. 013 sugar 345 / 17 likes in ~5 h (16:30), 014 dogs 66 after ~45 min (too early). The 16:30 slot keeps up when the topic is a mirror myth.
+- Applied today: two body mirror myths (015 head heat 16:30, 016 swallowed gum 20:45), both contrarian-flip hooks with a number (81.4), first run with "This is Myth Files." series card at ~3.3 s and the two-exit close (lib.mjs seriesCard / twoExit). Watch retention at 3–5 s for the series line and comments/shares for the close.
+- Credits: 7,852 left with ~19 days to reset, so Flash. Today cost only 456 (200 + 256): Flash now bills ~0.5 credit/char. At ~460/day the credits last to the reset (~30 Dec) with room for 2/day.
+- Flash Cedric: 75 words = 32.5 s; 87 words with "1998" and "years-old" = 41.9 s (sped 1.1x to 38.2). The two-exit close costs ~6 s, so keep the body to ~60 words.
+
 ## 2026-12-10 — Nate Gaffney breakdown (Creative Mode) → growth playbook
 - His growth came from one format (people "mirror" Reels, ~95% of views), one hook family (21 uses, 60% of views), a two-exit close, a series line, and re-shooting 5× winners within days while cutting how-tos. Figures are the breakdown author's own and unverified.
 - Added to CLAUDE.md as the growth playbook: mirror myths first, lock a hook family after ~2 weeks of tests, two-exit close instead of "Follow for Case N", "This is Myth Files." in the first 5 s, remake ≥ 5× winners within 7 days, drop < 1× categories, milestone Shorts at 1K/5K.
