@@ -7,6 +7,9 @@
 - Credits: 7,852 left with ~19 days to reset, so Flash. Today cost only 456 (200 + 256): Flash now bills ~0.5 credit/char. At ~460/day the credits last to the reset (~30 Dec) with room for 2/day.
 - Flash Cedric: 75 words = 32.5 s; 87 words with "1998" and "years-old" = 41.9 s (sped 1.1x to 38.2). The two-exit close costs ~6 s, so keep the body to ~60 words.
 
+## 2026-12-12 — Ayush: goal is a 100k median
+- New goal from Ayush: channel median 100k views per Short, clean growth only. From the next run: 20–25 s scripts, hero visual moving from frame 1, a visual change every ~2 s, mass-appeal mirror myths only, average view % target ≥ 80% (now 47–67%). Shorter scripts also roughly halve ElevenLabs credits per case.
+
 ## 2026-12-12 — Windsor + Buffer metrics + run notes
 - Windsor (last 14 d, Myth Files only): 011 shaving 1,113 (49% avg view), 008 bulls 1,111 (67%), 009 ostrich 1,032, 007 knuckles 655, 005 goldfish 577; median of the 12 listed cases ~373. No case is at 5x yet (~1,865), so no remake is due. 012 10% brain is weakest of the recent ones (251, 49%): abstract brain myth, no single visual.
 - Buffer (11 Dec 18:08 UTC): 013 sugar 929 / 28 likes (best like rate so far, ~3%), 014 dogs 965 / 16, 015 head heat 561 after ~7 h, 016 gum 239 after ~3 h. 013 and 014 both reached ~1k within ~30 h, level with the top cases: the mirror format is working, keep it.
