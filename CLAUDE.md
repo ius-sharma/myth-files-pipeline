@@ -1,7 +1,7 @@
 # Myth Files — daily YouTube Shorts system
 
 Owner: Ayush (talk to him in casual Hinglish). Channel: his YouTube (Windsor connector `youtube`, account `150385`).
-Goal: 10k subscribers by January 2027. Series: **Myth Files**, a 9:16 "Blueprint Case File" myth-busting Short.
+Goal: 10k subscribers by January 2027, and a channel median of 100k views per Short (Ayush, 12 Dec 2026; median was ~373 then). Series: **Myth Files**, a 9:16 "Blueprint Case File" myth-busting Short.
 
 ## Non-negotiable rules
 1. **Info must never be wrong.** Every claim in a script needs at least 2 reputable sources (encyclopedia, museum, university, NASA/space agency, peer-reviewed or a major science outlet). If a detail can't be verified, cut it. Never state a number, date, place or quote from memory alone.
