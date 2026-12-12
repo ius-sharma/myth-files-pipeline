@@ -1,0 +1,25 @@
+import os, sys, json
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from sfxlib import *
+words = json.load(open('words.json')); T = T_factory(words)
+DUR = 34.0; m = Mix(DUR)
+def click(): t = tt(.05); return hp(noise(.05), 2500) * env(len(t), .001, .01) * .8   # lamp switch
+def hum(d=1.5): t = tt(d); return (np.sin(2*np.pi*100*t) + .3*np.sin(2*np.pi*200*t)) * env(len(t), .2, d*.4) * .15
+m.add(.1, click(), .5); m.add(.2, hum(2.0), .3); m.add(T('eyes') - .3, downer(.6), .3)
+m.add(T('checked') - .1, paperslap(), .4); m.add(T('2007') + .3, stampfx(), .85)
+m.add(T('this') - .2, paperslap(), .4)
+m.add(T('two'), pop(600, 900, .07), .35); m.add(T('two') + .2, pop(700, 1000, .07), .35)
+m.add(T('dug') - .1, paperslap(), .4)
+for k in range(14): m.add(T('evidence') + .07*k, typekey(), .25, .5)
+m.add(T('your', 2) - .2, whoosh(.5, 300, 3000), .3); m.add(T('strain'), creak(.5), .3)
+m.add(T('squint'), thud(140, .2), .3)
+for k in range(4): m.add(T('blink') + .12*k, tick(1600 - 200*k), .3, .4)
+m.add(T('dry'), hiss(.6), .35); m.add(T('ache'), downer(.6), .35)
+m.add(T('rest') - .2, whoosh(.6, 200, 1200, rev=True), .25)
+m.add(T('lasting'), stampfx(), .75)
+m.add(T('harvard') - .2, paperslap(), .4)
+for k in range(12): m.add(T('agrees') + .07*k, typekey(), .25, .5)
+m.add(T('dim', 2) - .1, riser(1.6), .25); m.add(T('good'), typebell(), .35)
+m.add(T('if') - .2, paperslap(), .45); m.add(T('send') - .1, whoosh(.5, 600, 5000), .3); m.add(T('blaming'), click(), .4)
+m.save('sfx.wav')
+save_music('music.wav', music(DUR, seed=18, swells=[(T('your', 2), T('ache')), (T('dim', 2), T('light', 3))], dips=[(T('2007'), T('2007') + .6), (T('lasting'), T('lasting') + .4)])); print('ok')

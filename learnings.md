@@ -7,6 +7,14 @@
 - Credits: 7,852 left with ~19 days to reset, so Flash. Today cost only 456 (200 + 256): Flash now bills ~0.5 credit/char. At ~460/day the credits last to the reset (~30 Dec) with room for 2/day.
 - Flash Cedric: 75 words = 32.5 s; 87 words with "1998" and "years-old" = 41.9 s (sped 1.1x to 38.2). The two-exit close costs ~6 s, so keep the body to ~60 words.
 
+## 2026-12-12 — Windsor + Buffer metrics + run notes
+- Windsor (last 14 d, Myth Files only): 011 shaving 1,113 (49% avg view), 008 bulls 1,111 (67%), 009 ostrich 1,032, 007 knuckles 655, 005 goldfish 577; median of the 12 listed cases ~373. No case is at 5x yet (~1,865), so no remake is due. 012 10% brain is weakest of the recent ones (251, 49%): abstract brain myth, no single visual.
+- Buffer (11 Dec 18:08 UTC): 013 sugar 929 / 28 likes (best like rate so far, ~3%), 014 dogs 965 / 16, 015 head heat 561 after ~7 h, 016 gum 239 after ~3 h. 013 and 014 both reached ~1k within ~30 h, level with the top cases: the mirror format is working, keep it.
+- Applied today: 017 grey hair (sibling of 011 shaving, negative-command hook, 16:30) and 018 dim light (everyday habit, contrarian flip with a year in the hook, 20:45).
+- Credits: 5,739 left before today with ~18 days to reset, so Flash and short scripts (~80 words, 32-34 s). Today cost 418 (214 + 204). At ~420/day the rest lasts ~12 days (to ~24 Dec), about 6 days short of the 30 Dec reset: from ~20 Dec either 1 case/day or a top-up.
+- hookscore needs a number or a name in the hook (SPECIFICITY): "Reading in dim light won't ruin your eyes" scored 48.6, adding "Doctors checked in 2007" took it to 84.4. Digits in the script ("1 grey hair") also lift detect.py's specificity; Flash reads "1" as "one" fine.
+- No video ids for 013-016 in Windsor yet; 011/012 filled in.
+
 ## 2026-12-10 — Nate Gaffney breakdown (Creative Mode) → growth playbook
 - His growth came from one format (people "mirror" Reels, ~95% of views), one hook family (21 uses, 60% of views), a two-exit close, a series line, and re-shooting 5× winners within days while cutting how-tos. Figures are the breakdown author's own and unverified.
 - Added to CLAUDE.md as the growth playbook: mirror myths first, lock a hook family after ~2 weeks of tests, two-exit close instead of "Follow for Case N", "This is Myth Files." in the first 5 s, remake ≥ 5× winners within 7 days, drop < 1× categories, milestone Shorts at 1K/5K.
