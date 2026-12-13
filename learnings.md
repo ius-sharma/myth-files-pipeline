@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-13 (afternoon) — Ayush: Zack D. Films script style, blueprint visuals stay
+- Ayush studied Zack D. Films' 3 best Shorts and decided: copy Zack's script style for every case from 14 Dec, keep our own blueprint editing. Rules are in CLAUDE.md ("Zack script rules"): "If you…/When you…" opener, "But" turn at ~5 s, one cause-and-effect chain, every clause drawable, answer only in the last line, plain words, no CTA, no series line/card, 25–30 s.
+- Zack's scripts: 74–81 words, 29–31 s, ~150–160 wpm, no numbers, no CTA, last frame = first frame (loop). Our old scripts gave the answer in second 1 and spent ~28% of the words on the series line + two-exit close.
+- A 3D (Three.js + Poly Haven assets) pilot of the cats case was made and dropped: nowhere near Zack's quality on a 2-CPU cloud box without a GPU. Don't retry 3D unless Ayush asks.
+- Credits: ~4,380 left after the pilot voice (191). The cats voice is reusable (myth-files-media/prepared), so the next run needs only 1 new generation.
+- detect.py burstiness and hookscore are advisory for Zack-style scripts (long, even sentences and number-free openers score low by design).
+
 ## 2026-12-13 — Windsor + Buffer metrics + weekly review + run notes
 - Windsor now has ids for 013 sugar (sHFe1DS0wCo, 885 views, 52%) and 014 dogs (1DGvQCP1bzs, 964, 52%); nothing for 015+ yet. Buffer (12 Dec 20:23 UTC): 017 grey hair 1,100 / 10 likes in ~9 h, the fastest case yet; 015 head heat 837, 016 gum 801, 018 dim light 88 after ~1 h. Median 001–017 = 657; no case at 5x (3,285).
 - Hair/body mirror myths lead (011, 017 ≈ 1.7x), so today: 019 wet hair + cold (hair/body, contrarian flip, 20:45) and 020 swim after eating (kids/habit, negative command, 16:30). Weekly review locked contrarian flip as the main hook family and dropped history + abstract science (reviews/2026-12-13.md).

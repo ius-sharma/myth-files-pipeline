@@ -28,7 +28,7 @@ Mark done as `- [x] … (case NNN)`.
 - [x] You must wait 30 minutes after eating before swimming (case 020)
 
 ## Body, habits, kids, food (priority: mass-appeal mirror myths; hair is the best family so far)
-- [ ] Cats always land on their feet (animal)
+- [ ] Cats always land on their feet (animal) — **READY, do this one next.** Zack-style script approved by Ayush 13 Dec (the worked example in CLAUDE.md, word for word). Voice already generated (Cedric, Flash, 25.5 s): `myth-files-media/prepared/cats-feet-voice.mp3` + `cats-feet-words.json` ([[text,start,end]…]). Reuse them (no new ElevenLabs generation), then `git rm` the two prepared files once the case is queued. Sources checked: Smithsonian (front half turns first, 2026 Anatomical Record study), Live Science (front/back twist; unlikely to turn from 1–2 ft), Animal Medical Center NY (needs enough height to twist; chest/lung, face, limb, jaw injuries; 132 cats, 90% survived), ASPCA (short falls leave less time; shattered jaws, punctured lungs, broken limbs), Wikipedia Cat righting reflex. URLs: https://www.smithsonianmag.com/smart-news/how-do-cats-always-land-on-their-feet-researchers-examined-feline-spines-to-find-out-180988341/ · https://www.livescience.com/animals/cats/how-do-cats-land-on-their-feet · https://www.amcny.org/pet_health_library/high-rise-syndrome-in-cats · https://aspca.org/node/68037 · https://en.wikipedia.org/wiki/Cat_righting_reflex
 - [ ] Cold weather itself gives you a cold (body mirror; close to 019, use only as a Part 2 if 019 hits)
 - [ ] Touching a baby bird makes its parents abandon it (animal; Cornell/SciAm say myth, but few numbers: needs a study with figures)
 - [ ] Cutting/trimming your hair makes it grow faster (hair family; needs a dermatology source + 1 more)
