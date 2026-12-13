@@ -1,5 +1,13 @@
 # Learnings (newest first)
 
+## 2026-12-13 — Windsor + Buffer metrics + weekly review + run notes
+- Windsor now has ids for 013 sugar (sHFe1DS0wCo, 885 views, 52%) and 014 dogs (1DGvQCP1bzs, 964, 52%); nothing for 015+ yet. Buffer (12 Dec 20:23 UTC): 017 grey hair 1,100 / 10 likes in ~9 h, the fastest case yet; 015 head heat 837, 016 gum 801, 018 dim light 88 after ~1 h. Median 001–017 = 657; no case at 5x (3,285).
+- Hair/body mirror myths lead (011, 017 ≈ 1.7x), so today: 019 wet hair + cold (hair/body, contrarian flip, 20:45) and 020 swim after eating (kids/habit, negative command, 16:30). Weekly review locked contrarian flip as the main hook family and dropped history + abstract science (reviews/2026-12-13.md).
+- First 20–25 s cases: Flash Cedric read 61 words in 28.7 s (019, a year + 3 numbers) and 26.2 s (020); sped 1.12x / 1.08x to 25.7 / 24.3 s. Aim for ~55 words on Flash so the speed-up stays small.
+- Credits: 4,912 left before today with ~17 days to reset, so Flash. Today cost 338 (171 + 167). At ~340/day the rest (~4,570) lasts ~13 days, to ~26 Dec, 4 days short of the 30 Dec reset.
+- Buffer published 017 at 16:43 IST and 018 at 20:46 IST (posts created by the Buffer routine at its own run), close enough to the slots.
+- Average view % is still 46–67% on 001–014 (target 80%). Read 019/020 retention against 015–018 to see if the shorter length helps.
+
 ## 2026-12-11 — Windsor + Buffer metrics + run notes
 - Windsor now has ids for 009 (v7Agy2Fv5K8, 1,021 views, 54%) and 010 (24fQo1IvGp0, 279, 50%). Myth Files median over 001–012 ≈ 373 views; no case is at 5× yet (top: 011 shaving 1,119 ≈ 3.0×, 008 bulls 1,106, 009 ostrich 1,021). Bottom: 002 Edison 111, 001 Watt 134 (history) and 012 brain 277, 010 chameleon 279 (abstract).
 - Buffer (10 Dec 16:01 UTC): 011 shaving 1,119 / 12 likes is the best case, and it's a pure body mirror at 16:30. 013 sugar 345 / 17 likes in ~5 h (16:30), 014 dogs 66 after ~45 min (too early). The 16:30 slot keeps up when the topic is a mirror myth.

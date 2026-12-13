@@ -24,20 +24,20 @@ Mark done as `- [x] … (case NNN)`.
 - [x] Swallowed gum stays in your stomach for 7 years (case 016)
 - [x] Plucking a grey hair makes more grow back (case 017)
 - [x] Reading in dim light ruins your eyes (case 018)
+- [x] Going out with wet hair gives you a cold (case 019)
+- [x] You must wait 30 minutes after eating before swimming (case 020)
 
-## Science & body (priority this week: everyday science/animal myths with a visual payoff)
+## Body, habits, kids, food (priority: mass-appeal mirror myths; hair is the best family so far)
 - [ ] Cats always land on their feet (animal)
-- [ ] Diamonds are made from coal
-- [ ] You must wait 30 minutes after eating before swimming (habit mirror)
-- [ ] Cracking a window / cold weather gives you a cold (body mirror)
+- [ ] Cold weather itself gives you a cold (body mirror; close to 019, use only as a Part 2 if 019 hits)
 - [ ] Touching a baby bird makes its parents abandon it (animal; Cornell/SciAm say myth, but few numbers: needs a study with figures)
+- [ ] Cutting/trimming your hair makes it grow faster (hair family; needs a dermatology source + 1 more)
+- [ ] Hair and nails keep growing after death (body; check Snopes/SciAm/dermatology)
+- [ ] Eating carrots gives you night vision (food; WWII story, needs 2 sources for the propaganda origin)
+- [ ] You need 8 glasses of water a day (water; nuance: total fluid incl. food, check Mayo + Valtin 2002)
+- [ ] Sitting too close to the TV ruins your eyes (eyes, sibling of 018; AAO source)
+- [ ] Sugar rots teeth by itself / brushing right after eating (check ADA first)
 
-## Inventions & history
-- [ ] Newton discovered gravity when an apple hit his head
-- [ ] Columbus proved the Earth was round / people thought it was flat
-- [ ] Einstein failed maths at school
-- [ ] Napoleon was very short
-- [ ] Vikings wore horned helmets
-- [ ] Marie Antoinette said "Let them eat cake"
-- [ ] Shah Jahan cut off the Taj Mahal workers' hands (India-relevant legend)
-- [ ] Alexander Graham Bell was the only inventor of the telephone
+## Dropped (weekly review 13 Dec 2026: < 1x median)
+- Inventions & history (001 Watt 0.2x, 002 Edison 0.2x). Parked candidates: Newton's apple, Columbus flat Earth, Einstein failed maths, Napoleon short, Viking horns, "Let them eat cake", Taj Mahal hands, Bell telephone.
+- Abstract science/space (003 Great Wall 0.5x, 004 lightning 0.4x, 010 chameleon 0.5x, 012 brain 0.5x). Parked: diamonds from coal.
