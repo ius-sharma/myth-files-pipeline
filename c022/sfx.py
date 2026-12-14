@@ -1,0 +1,25 @@
+import os, sys, json
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from sfxlib import *
+words = json.load(open('words.json')); T = T_factory(words)
+DUR = 29.7; m = Mix(DUR)
+def snip():
+    a = hp(noise(.05), 3500) * env(int(.05*sr), .0005, .008); b = bp(noise(.06), 1800, 6000) * env(int(.06*sr), .0005, .012)
+    s = np.zeros(int(.12*sr)); s[:len(a)] += a; s[int(.04*sr):int(.04*sr)+len(b)] += b * .8; return s
+for c in [0.35, T('weeks') - .05, T('faster') + .1]: m.add(c, snip(), .6, .55)
+m.add(T('6') - .05, paperslap(), .35); m.add(T('8'), pop(600, 1000, .06), .3)
+m.add(T('faster') - .1, whoosh(.4, 900, 6000), .3)
+m.add(T('but') - .2, whoosh(.6, 300, 3000), .4)
+m.add(T('bulb') - .05, pop(400, 800, .1), .4); m.add(T('bulb'), sub(1.0), .25)
+m.add(T('see') - .1, scribble(.3), .25); m.add(T('dead'), stampfx(), .75)
+m.add(T('scissors') + .25, snip(), .7, .45); m.add(T('reach'), pop(900, 500, .08), .35)
+for k in range(10): m.add(T('so') + .3 + k * .32, tick(1500 + 60 * k, .02), .22, .45)
+m.add(T('1') - .05, pop(600, 1200, .07), .35); m.add(T('month'), paperslap(), .35)
+m.add(T('skip') - .05, thud(120, .25), .45); m.add(T('trims') - .05, scribble(.2), .3)
+m.add(T('split'), creak(1.4), .35); m.add(T('creep'), riser(1.0), .3)
+m.add(T('snaps') - .02, hp(noise(.1), 1500) * env(int(.1*sr), .0005, .03), .9); m.add(T('snaps') + .02, stampfx(), .55)
+m.add(T('so', 2) - .2, whoosh(.5, 600, 4000), .35); m.add(T("won't"), pop(500, 900, .08), .35)
+m.add(T('stops') + .1, snip(), .7, .55); m.add(T('breaking'), typebell(), .3)
+m.add(T('breaking') + .8, whoosh(.6, 400, 4000, rev=True), .3)
+m.save('sfx.wav')
+save_music('music.wav', music(DUR, seed=22, swells=[(T('but'), T('dead')), (T('split'), T('snaps'))], dips=[(T('dead'), T('dead') + .4), (T('snaps'), T('snaps') + .5)])); print('ok')

@@ -1,0 +1,26 @@
+import os, sys, json
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from sfxlib import *
+words = json.load(open('words.json')); T = T_factory(words)
+DUR = 27.6; m = Mix(DUR)
+def wind(d): n = noise(d); return bp(n, 250, 1800) * (0.5 + 0.5*np.sin(np.pi*np.arange(len(n))/len(n))) * .25
+m.add(0.15, scribble(.2), .25); m.add(0.5, whoosh(.8, 200, 2500), .4)          # paws scrabble, slip
+m.add(T('balcony') - .1, wind(3.4), .5)
+m.add(T('feet') - .05, pop(600, 1100, .08), .4)
+m.add(T('in') - .2, whoosh(.5, 400, 5000), .35); m.add(T('in'), wind(7.0), .35)
+m.add(T('bends'), creak(.4), .3)
+m.add(T('twists') - .05, whoosh(.45, 800, 5000), .4); m.add(T('first'), pop(500, 900, .07), .3)
+m.add(T('swings') - .05, whoosh(.45, 600, 4000, rev=True), .4); m.add(T('follow'), pop(700, 1200, .07), .3, .6)
+for k in range(12): m.add(T('but') + k * .15, tick(2400, .02), .3, .4 + .2 * (k % 2))
+m.add(T('time'), typebell(), .3)
+m.add(T('short') - .1, scribble(.25), .25); m.add(T('drop'), whoosh(.6, 300, 3000), .4)
+m.add(T('ground') + .05, thud(80, .4), .8); m.add(T('turning'), stampfx(), .7)
+m.add(T('high') - .2, riser(1.0), .3); m.add(T('window'), whoosh(1.6, 200, 3000), .45); m.add(T('window') + .3, wind(1.6), .5)
+m.add(T('landing') - .05, thud(70, .45), .8)
+m.add(T('broken') - .15, downer(.6), .35)
+m.add(T('legs'), hp(noise(.08), 1500) * env(int(.08*sr), .001, .02), .55); m.add(T('legs') + .1, hp(noise(.08), 1500) * env(int(.08*sr), .001, .02), .5, .6)
+m.add(T('jaw'), hp(noise(.08), 1200) * env(int(.08*sr), .001, .02), .6, .7)
+m.add(T('lungs') - .05, sub(1.2), .5)
+m.add(T('lungs') + .9, scribble(.2), .2)
+m.save('sfx.wav')
+save_music('music.wav', music(DUR, seed=21, swells=[(T('in'), T('follow')), (T('and', 2), T('landing'))], dips=[(T('ground'), T('ground') + .5), (T('broken'), T('broken') + .4)])); print('ok')

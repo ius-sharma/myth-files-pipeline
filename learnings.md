@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-14 — Windsor + Buffer metrics + run notes
+- Buffer (13 Dec 22:44 UTC): 019 wet hair 1,010 views / 12 likes in ~7.5 h and 020 swim-after-eating 962 / 19 in ~10 h: the first 25-28 s cases reached ~1k faster than any earlier case. 017 grey hair 1,124, but 018 dim light only 128 after ~31 h (0.2x): the eye/habit myth flopped where hair and kids myths hit.
+- Windsor ids: 015 head heat GjY2u-2CFyE (731 views, 38% avg view, the lowest yet) and 016 gum aTYHbXc-7fw (566, 48%). Both were the series-card + two-exit-close cases, which backs the 13 Dec decision to drop the series line and close.
+- Myth Files median 001-020 ≈ 620 views (5x = ~3,100): still no remake due. Hair is the best family (011, 017 and 019 all ≈ 1.6-1.8x), so today: 022 hair trims (hair family, 16:30) + 021 cats (approved Zack script, prepared voice, 20:45). Both are the first Zack-style scripts: compare their avg view % with 019/020 (no Windsor % for those yet).
+- Credits: 3,852 left before today with ~16 days to reset, so Flash. Today cost only 207 (022; the cats voice was prepared). At ~210/case, 2 cases a day runs out around 23 Dec, ~7 days before the 30 Dec reset: from ~20 Dec drop to 1 case a day unless Ayush tops up.
+- Flash Cedric: 82 Zack-style words with 3 small numbers = 27.7 s, no speed-up needed. detect.py needs ~3 digits per 80 words for SPECIFICITY ≥ 55 on a Zack script: small natural numbers ("every 6 to 8 weeks", "about 1 centimetre") do it without breaking the no-numbers feel.
+
 ## 2026-12-13 (afternoon) — Ayush: Zack D. Films script style, blueprint visuals stay
 - Ayush studied Zack D. Films' 3 best Shorts and decided: copy Zack's script style for every case from 14 Dec, keep our own blueprint editing. Rules are in CLAUDE.md ("Zack script rules"): "If you…/When you…" opener, "But" turn at ~5 s, one cause-and-effect chain, every clause drawable, answer only in the last line, plain words, no CTA, no series line/card, 25–30 s.
 - Zack's scripts: 74–81 words, 29–31 s, ~150–160 wpm, no numbers, no CTA, last frame = first frame (loop). Our old scripts gave the answer in second 1 and spent ~28% of the words on the series line + two-exit close.
