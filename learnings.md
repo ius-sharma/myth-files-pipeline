@@ -1,5 +1,9 @@
 # Learnings (newest first)
 
+## 2026-12-14 (later) — Ayush: voice moves to Gemini TTS
+- From the next run the voice comes from Gemini TTS (tools/voice/gemini_tts.py, voice Charon) instead of ElevenLabs; word timings from faster-whisper (tools/voice/align.py, tested on c022: mean 0.14 s off ElevenLabs' own timings). ElevenLabs Flash stays only as a fallback.
+- Blocker found: this cloud environment blocks generativelanguage.googleapis.com (proxy 403). It has to be added to the allowed domains, and GEMINI_API_KEY set as an environment variable (never in the repo), before Gemini can run.
+
 ## 2026-12-14 — Windsor + Buffer metrics + run notes
 - Buffer (13 Dec 22:44 UTC): 019 wet hair 1,010 views / 12 likes in ~7.5 h and 020 swim-after-eating 962 / 19 in ~10 h: the first 25-28 s cases reached ~1k faster than any earlier case. 017 grey hair 1,124, but 018 dim light only 128 after ~31 h (0.2x): the eye/habit myth flopped where hair and kids myths hit.
 - Windsor ids: 015 head heat GjY2u-2CFyE (731 views, 38% avg view, the lowest yet) and 016 gum aTYHbXc-7fw (566, 48%). Both were the series-card + two-exit-close cases, which backs the 13 Dec decision to drop the series line and close.
