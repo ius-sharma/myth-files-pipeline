@@ -1,0 +1,21 @@
+import os, sys, json
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from sfxlib import *
+words = json.load(open('words.json')); T = T_factory(words)
+DUR = 29.8; m = Mix(DUR)
+def gulp(): t = tt(.18); return np.sin(2*np.pi*(180 - 300*t)*t) * env(len(t), .005, .05) * .8
+for k in range(4): m.add(0.2 + k * .55, gulp(), .35)
+for k in range(8): m.add(T('8') + k * (T('drop') - T('8')) / 8, tick(1600 + 80 * k, .025), .25, .45)
+m.add(T('8') - .05, pop(600, 1000, .07), .35); m.add(T('probably'), paperslap(), .3)
+m.add(T('drop'), splash(.35), .4)
+m.add(T('but') - .2, whoosh(.6, 300, 3000), .4); m.add(T('20') - .05, pop(500, 900, .08), .4)
+for k, w in enumerate(['food', 'food', 'eat', 'eat']): m.add(T(w) - .3 + k * .2, thud(140, .2), .3)
+for w in ['tea', 'coffee', 'milk']: m.add(T(w) - .1, pop(700, 1200, .06), .35); m.add(T(w) + .25, splash(.3), .25)
+m.add(T('count'), typebell(), .25)
+m.add(T('as') - .2, whoosh(.5, 400, 4000), .35); m.add(T('saltier'), scribble(.3), .25)
+m.add(T('brain') - .05, sub(1.0), .3); m.add(T('thirst') - .1, riser(.5), .3); m.add(T('thirst') + .15, stampfx(), .55)
+m.add(T('then') - .2, whoosh(.5, 300, 3000), .35); m.add(T('hold'), creak(.5), .35); m.add(T('less'), pop(900, 500, .08), .35)
+m.add(T('so', 2) - .2, whoosh(.5, 600, 4000), .35); m.add(T('magic'), scribble(.3), .3); m.add(T('8', 2) + .05, stampfx(), .7)
+m.add(T('drink'), gulp(), .4); m.add(T('drink') + .5, gulp(), .35); m.add(T("you're") + .1, typebell(), .3)
+m.save('sfx.wav')
+save_music('music.wav', music(DUR, seed=23, swells=[(T('but'), T('eat')), (T('as'), T('thirst'))], dips=[(T('thirst'), T('thirst') + .4), (T('8', 2), T('8', 2) + .5)])); print('ok')

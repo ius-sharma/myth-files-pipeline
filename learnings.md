@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-15 — Windsor + Buffer metrics + run notes
+- Buffer (15 Dec 01:13 UTC): 021 cats 1,052 views / 20 likes in ~4 h, the fastest start yet; 022 hair trims 1,089 / 13 in ~7 h; 019 wet hair 1,014, 020 swim 969. The first two Zack-style cases started faster than any earlier case, but every recent case flattens near ~1,000: we're hitting the same first-push ceiling, not breaking out.
+- Windsor (last 7 d) now has ids for 017 grey hair (bYxuOw2UNIY, 1,124 views, 51.6% avg view) and 018 dim light (VerkfQDnQRA, 112, 31.7%). Nothing for 019+ yet, so no avg view % for the Zack cases. Median 001-022 is still well under 1,000 (5x ≈ 3-4k): no remake due.
+- Applied today: 023 water 8 glasses (everyday body habit, 16:30) and 024 touching baby birds (animal, 20:45, like 021 cats). Both Zack-style.
+- Gemini still unusable: GEMINI_API_KEY not set and generativelanguage.googleapis.com returns 403 here, so ElevenLabs Flash again. Credits: 3,387 left before today, today cost 399 (201 + 198). ~2,990 left with ~15 days to the 30 Dec reset: at ~400/day that runs out ~22 Dec.
+- Fact check: "mother bird smells you" — sources disagree on birds' sense of smell (Cornell: most smell well; SciAm/Live Science: weak), so the script states only the myth and the verdict, never a smell fact. Check the "why" behind a myth as hard as the myth.
+
 ## 2026-12-14 (later) — Ayush: voice moves to Gemini TTS
 - From the next run the voice comes from Gemini TTS (tools/voice/gemini_tts.py, voice Charon) instead of ElevenLabs; word timings from faster-whisper (tools/voice/align.py, tested on c022: mean 0.14 s off ElevenLabs' own timings). ElevenLabs Flash stays only as a fallback.
 - Blocker found: this cloud environment blocks generativelanguage.googleapis.com (proxy 403). It has to be added to the allowed domains, and GEMINI_API_KEY set as an environment variable (never in the repo), before Gemini can run.

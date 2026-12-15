@@ -28,13 +28,13 @@ Mark done as `- [x] … (case NNN)`.
 - [x] You must wait 30 minutes after eating before swimming (case 020)
 - [x] Cats always land on their feet (case 021)
 - [x] Trimming your hair makes it grow faster (case 022)
+- [x] You need 8 glasses of water a day (case 023)
+- [x] Touching a baby bird makes its parents abandon it (case 024)
 
 ## Body, habits, kids, food (priority: mass-appeal mirror myths; hair is the best family so far)
 - [ ] Cold weather itself gives you a cold (body mirror; close to 019, use only as a Part 2 if 019 hits)
-- [ ] Touching a baby bird makes its parents abandon it (animal; Cornell/SciAm say myth, but few numbers: needs a study with figures)
 - [ ] Hair and nails keep growing after death (body; check Snopes/SciAm/dermatology)
 - [ ] Eating carrots gives you night vision (food; WWII story, needs 2 sources for the propaganda origin)
-- [ ] You need 8 glasses of water a day (water; nuance: total fluid incl. food, check Mayo + Valtin 2002)
 - [ ] Sitting too close to the TV ruins your eyes (eyes, sibling of 018; AAO source; 018 only hit ~0.2x, so low priority)
 - [ ] Sugar rots teeth by itself / brushing right after eating (check ADA first)
 
