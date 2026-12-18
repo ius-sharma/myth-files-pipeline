@@ -1,5 +1,13 @@
 # Learnings (newest first)
 
+## 2026-12-18 — Buffer metrics + run notes
+- Buffer (17 Dec 06:48 UTC): 023 water 1,165 views / 17 likes, 022 hair trims 1,135, 021 cats 1,094, 019 wet hair 1,015, 020 swim 998, 016 gum 952. Every case since 016 still stalls at ~1,000-1,170; median ≈ 1,000, so 5x ≈ 5,000: no remake due. Like rate is highest on cats (1.8%) and swim (1.8%).
+- 024 baby bird never reached Buffer (no post on the YouTube channel), and 023 went out at 16 Dec 01:54 IST instead of 15 Dec 16:30. The Buffer routine looks late or stuck (the org also has a 10-scheduled-post limit shared with the BoringTools Instagram posts). 024 was re-queued for 18 Dec 16:30 IST. Check tomorrow that both 024 and 025 went out on time.
+- No pipeline runs on 16-17 Dec, but ElevenLabs credits fell from ~2,990 (15 Dec) to 2,186, so ~800 went elsewhere. Today cost 217, leaving ~1,970 with ~12 days to the 30 Dec reset. At ~210/case that is ~9 cases, so 1 new case a day until the reset or a top-up. Today: 1 new case (025) + the re-slotted 024.
+- Windsor YouTube quota was used up again at 10:40 IST, so there's no avg view % for the Zack cases yet. Gemini is still blocked: GEMINI_API_KEY is not set and the host returns 403.
+- 025 hair/nails after death: Flash Cedric read 81 Zack words in 31.7 s (slower than 021's 76 in 25.5 s), sped 1.1x to 28.9 s. Keep Zack scripts at ≤ 75 words on Flash.
+- Fact check: BBC Science Focus says hair and nails could grow "a tiny bit" right after death, so the script says "barely changes", not "stops dead". Absolute verdicts need every source to agree.
+
 ## 2026-12-15 — Windsor + Buffer metrics + run notes
 - Buffer (15 Dec 01:13 UTC): 021 cats 1,052 views / 20 likes in ~4 h, the fastest start yet; 022 hair trims 1,089 / 13 in ~7 h; 019 wet hair 1,014, 020 swim 969. The first two Zack-style cases started faster than any earlier case, but every recent case flattens near ~1,000: we're hitting the same first-push ceiling, not breaking out.
 - Windsor (last 7 d) now has ids for 017 grey hair (bYxuOw2UNIY, 1,124 views, 51.6% avg view) and 018 dim light (VerkfQDnQRA, 112, 31.7%). Nothing for 019+ yet, so no avg view % for the Zack cases. Median 001-022 is still well under 1,000 (5x ≈ 3-4k): no remake due.

@@ -33,7 +33,7 @@ Mark done as `- [x] … (case NNN)`.
 
 ## Body, habits, kids, food (priority: mass-appeal mirror myths; hair is the best family so far)
 - [ ] Cold weather itself gives you a cold (body mirror; close to 019, use only as a Part 2 if 019 hits)
-- [ ] Hair and nails keep growing after death (body; check Snopes/SciAm/dermatology)
+- [x] Hair and nails keep growing after death (case 025)
 - [ ] Eating carrots gives you night vision (food; WWII story, needs 2 sources for the propaganda origin)
 - [ ] Sitting too close to the TV ruins your eyes (eyes, sibling of 018; AAO source; 018 only hit ~0.2x, so low priority)
 - [ ] Sugar rots teeth by itself / brushing right after eating (check ADA first)
