@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-19 — Windsor + Buffer metrics + run notes
+- Windsor finally has the Zack-style cases, and retention jumped: 021 cats 75.8% avg view (1,096 views), 022 hair trims 67.6% (1,140), 023 water 65.6% (1,164) vs 46-52% for the older formats (019 wet hair 46.4%, 020 swim 48.9%, 017 grey hair 51.6%) and 35% for 015/018. The Zack script works for retention; views still stall at ~1,100-1,170, so the ceiling is now reach, not the hook.
+- Video ids filled in: 019 _RESjNm_RyI, 020 rpzP9kFOPmQ, 021 DZo0ZK1reU8, 022 yAUNkdrE6Qs, 023 LmzXVWKKAaA. Median still ~1,000; 5x ≈ 5,000: no remake due.
+- Buffer: 024 baby bird went out 18 Dec 18:32 IST (not 16:30), but 025 (queued for 18 Dec 20:45) never became a Buffer post, same as 024 on 15 Dec. The Buffer routine seems to take only one Myth Files entry per day (the org has a 10-scheduled-post limit shared with BoringTools). 025 re-slotted to 19 Dec 16:30, 026 new at 20:45. If 025 misses again, Ayush should check the Duet routine.
+- Gemini still blocked (no GEMINI_API_KEY, host 403): ElevenLabs Flash. Credits 1,727 before today, 026 cost 202, ~1,525 left with ~11 days to the 30 Dec reset: still 1 new case/day.
+- Flash Cedric: 76 Zack words with one number ("10") = 28.2 s, no speed-up. ≤ 76 words is the safe Flash length.
+
 ## 2026-12-18 — Buffer metrics + run notes
 - Buffer (17 Dec 06:48 UTC): 023 water 1,165 views / 17 likes, 022 hair trims 1,135, 021 cats 1,094, 019 wet hair 1,015, 020 swim 998, 016 gum 952. Every case since 016 still stalls at ~1,000-1,170; median ≈ 1,000, so 5x ≈ 5,000: no remake due. Like rate is highest on cats (1.8%) and swim (1.8%).
 - 024 baby bird never reached Buffer (no post on the YouTube channel), and 023 went out at 16 Dec 01:54 IST instead of 15 Dec 16:30. The Buffer routine looks late or stuck (the org also has a 10-scheduled-post limit shared with the BoringTools Instagram posts). 024 was re-queued for 18 Dec 16:30 IST. Check tomorrow that both 024 and 025 went out on time.
