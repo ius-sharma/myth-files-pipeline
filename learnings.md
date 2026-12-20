@@ -1,5 +1,13 @@
 # Learnings (newest first)
 
+## 2026-12-20 — Windsor + Buffer metrics + weekly review + run notes
+- Windsor (last 14 d): Zack cases hold retention (021 cats 75.7%, 022 67.5%, 023 65.7%) but views still stop at ~1.1-1.2k; median 005-024 ≈ 1,010, 5x ≈ 5,050: no remake due. Windsor has nothing for 024+ yet; subscriber_count 19, ~1 gained 14-17 Dec.
+- Buffer: 024 baby bird 1,201 views / 17 likes. 025 went out 19 Dec 18:38 IST, but 026 (19 Dec 20:45) never became a post: the routine took one entry again. 026 re-slotted to 20 Dec 16:30, 027 spicy food at 20:45. 024 + 025 removed from the queue/media repo.
+- Applied: myth tag from frame 1 (027), queue 1 entry/day from tomorrow (CLAUDE.md), backlog refilled (reviews/2026-12-20.md).
+- Gemini still blocked (no GEMINI_API_KEY, host 403): ElevenLabs Flash. Credits 1,408 before today, 027 cost 203, ~1,205 left to the 30 Dec reset.
+- Flash Cedric: 77 Zack words with no numbers = 30.05 s (slower than 026's 76 in 28.2 s); sped 1.05x to 28.7 s. Keep to ≤ 74 words.
+- Fact check: sources disagree on whether H. pylori or NSAIDs cause most ulcers (Nobel >90% duodenal vs University Hospitals 80-90% NSAIDs), so the script names both and ranks neither.
+
 ## 2026-12-19 — Windsor + Buffer metrics + run notes
 - Windsor finally has the Zack-style cases, and retention jumped: 021 cats 75.8% avg view (1,096 views), 022 hair trims 67.6% (1,140), 023 water 65.6% (1,164) vs 46-52% for the older formats (019 wet hair 46.4%, 020 swim 48.9%, 017 grey hair 51.6%) and 35% for 015/018. The Zack script works for retention; views still stall at ~1,100-1,170, so the ceiling is now reach, not the hook.
 - Video ids filled in: 019 _RESjNm_RyI, 020 rpzP9kFOPmQ, 021 DZo0ZK1reU8, 022 yAUNkdrE6Qs, 023 LmzXVWKKAaA. Median still ~1,000; 5x ≈ 5,000: no remake due.

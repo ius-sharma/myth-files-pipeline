@@ -37,6 +37,12 @@ Mark done as `- [x] … (case NNN)`.
 - [x] Eating carrots gives you night vision (case 026; WWII radar story left out, the RAF Museum disputes the cover-up version)
 - [ ] Sitting too close to the TV ruins your eyes (eyes, sibling of 018; AAO source; 018 only hit ~0.2x, so low priority)
 - [ ] Sugar rots teeth by itself / brushing right after eating (check ADA first)
+- [x] Spicy food causes stomach ulcers (case 027)
+- [ ] A dog's mouth is cleaner than a human's (pets mirror; check vet-school sources)
+- [ ] One dog year = 7 human years (pets mirror; UCSD 2019 epigenetic clock + AVMA)
+- [ ] Waking a sleepwalker is dangerous (sleep mirror; sleep foundation + NHS)
+- [ ] Eating late at night makes you gain weight (food habit; needs 2 sources that agree, drop if they split)
+- [ ] Feed a cold, starve a fever (body/kids; check before scripting)
 
 ## Dropped (weekly review 13 Dec 2026: < 1x median)
 - Inventions & history (001 Watt 0.2x, 002 Edison 0.2x). Parked candidates: Newton's apple, Columbus flat Earth, Einstein failed maths, Napoleon short, Viking horns, "Let them eat cake", Taj Mahal hands, Bell telephone.
