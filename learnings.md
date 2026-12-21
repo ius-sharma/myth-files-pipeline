@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-21 — Windsor + Buffer metrics + retention + run notes
+- Windsor (last 14 d): 024 baby bird id L8WO_0BC-_0, 1,201 views, 62.5% avg view. Zack cases still 62-76% retention but every case stops at ~1.0-1.2k views; median ≈ 1,010, 5x ≈ 5,050: no remake due. Buffer: 025 hair/nails 1,012, 026 carrots 781 after ~3 h (20 Dec 16:23 UTC).
+- Buffer posted 026 (20 Dec 18:43 IST) but 027 (20 Dec 20:45) never became a post: the routine took one entry again even with the queue at 2. Per the queue rule, 027 re-slotted to 21 Dec 16:30 and no new case made today. Ayush still needs to fix the Buffer/Duet routine; until then the channel only gets 1 video every day at best.
+- Retention (first read, 021-024): curves start at 128-135% (loops) and fall to 36-45% at the end. The tool's "hook leak" is start-minus-30 s, which on a <30 s Short is the whole video, so ignore that number. The real cliff is the same on all four: 15% → 30% of the video (~4-8 s) loses 28-33 points, right as the "But…" turn starts explaining the mechanism (021 "In the air, it bends in the middle…", 022 "But your hair grows from a tiny bulb…", 023 "But about 20% of your water…", 024 "But often, it's a fledgling. A young robin hops…"). 024 also slides hard 30% → 50% (80 → 49).
+- ONE change: make the "But" line a stakes/surprise beat with its own big on-screen reveal (what goes wrong or what's really happening, in ≤ 8 words) before the step-by-step explanation starts, and land it by ~4 s instead of ~5-6 s.
+- No voice today, so ElevenLabs credits unchanged (~1,205 left to the 30 Dec reset).
+
 ## 2026-12-20 — Windsor + Buffer metrics + weekly review + run notes
 - Windsor (last 14 d): Zack cases hold retention (021 cats 75.7%, 022 67.5%, 023 65.7%) but views still stop at ~1.1-1.2k; median 005-024 ≈ 1,010, 5x ≈ 5,050: no remake due. Windsor has nothing for 024+ yet; subscriber_count 19, ~1 gained 14-17 Dec.
 - Buffer: 024 baby bird 1,201 views / 17 likes. 025 went out 19 Dec 18:38 IST, but 026 (19 Dec 20:45) never became a post: the routine took one entry again. 026 re-slotted to 20 Dec 16:30, 027 spicy food at 20:45. 024 + 025 removed from the queue/media repo.
