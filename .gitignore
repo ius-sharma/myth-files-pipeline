@@ -6,3 +6,7 @@ node_modules/
 */seg/
 *.log
 __pycache__/
+collage/models/
+*/sp/
+*/part*
+*/ev.json

@@ -1,0 +1,58 @@
+{
+"h1": {
+"t": 0.05,
+"d": 2.538,
+"x": "You drop your pizza. Quick, five-second rule!"
+},
+"h2": {
+"t": 2.748,
+"d": 1.41,
+"x": "But the germs don't wait."
+},
+"t1": {
+"t": 4.498,
+"d": 4.695,
+"x": "Rutgers scientists put the rule to the test, more than two and a half thousand times."
+},
+"m1": {
+"t": 9.492,
+"d": 3.182,
+"x": "Watermelon picked up bacteria in less than one second."
+},
+"w1": {
+"t": 13.035,
+"d": 1.536,
+"x": "Bacteria move with moisture."
+},
+"w2": {
+"t": 14.711,
+"d": 3.255,
+"x": "So wet food grabs the most, and a gummy bear the least."
+},
+"f1": {
+"t": 18.266,
+"d": 1.255,
+"x": "The floor matters too."
+},
+"f2": {
+"t": 19.621,
+"d": 2.596,
+"x": "Carpet passed on far less than tile or steel."
+},
+"l1": {
+"t": 22.477,
+"d": 2.404,
+"x": "And yes, waiting longer does make it worse."
+},
+"e1": {
+"t": 25.201,
+"d": 1.334,
+"x": "But the five-second rule?"
+},
+"e2": {
+"t": 26.735,
+"d": 1.612,
+"x": "It's about five seconds late."
+},
+"end": 28.697041666666667
+}

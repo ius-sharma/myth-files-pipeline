@@ -1,0 +1,83 @@
+{
+"h1": {
+"t": 0.05,
+"d": 2.329,
+"x": "One dog year equals seven human years?"
+},
+"h2": {
+"t": 2.499,
+"d": 1.08,
+"x": "The math is wrong."
+},
+"p1": {
+"t": 3.93,
+"d": 3.028,
+"x": "At six months old, many dogs already hit puberty."
+},
+"p2": {
+"t": 7.078,
+"d": 2.968,
+"x": "Times seven, that's a three-and-a-half-year-old human."
+},
+"p3": {
+"t": 10.345,
+"d": 0.857,
+"x": "Yeah... no."
+},
+"d1": {
+"t": 11.522,
+"d": 3.943,
+"x": "So scientists checked the DNA of a hundred and five Labradors."
+},
+"r1": {
+"t": 15.605,
+"d": 3.664,
+"x": "A one-year-old dog was closer to a thirty-year-old human."
+},
+"s1": {
+"t": 19.669,
+"d": 1.429,
+"x": "Then the aging slows down."
+},
+"s2": {
+"t": 21.218,
+"d": 3.293,
+"x": "A rough guide from vets says fifteen human years for year one,"
+},
+"s3": {
+"t": 24.551,
+"d": 1.06,
+"x": "nine for year two,"
+},
+"s4": {
+"t": 25.651,
+"d": 1.152,
+"x": "then about five a year."
+},
+"s5": {
+"t": 26.983,
+"d": 2.874,
+"x": "Two different estimates. Neither one is a flat seven."
+},
+"z1": {
+"t": 30.177,
+"d": 4.226,
+"x": "Size matters too. Big dogs become seniors sooner than small ones."
+},
+"e1": {
+"t": 34.703,
+"d": 1.557,
+"x": "So your one-year-old puppy?"
+},
+"e2": {
+"t": 36.36,
+"d": 1.188,
+"x": "Basically thirty."
+},
+"e3": {
+"t": 37.767,
+"d": 1.314,
+"x": "And still eating socks."
+},
+"end": 39.43120833333333
+}

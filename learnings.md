@@ -1,5 +1,11 @@
 # Learnings (newest first)
 
+## 2026-12-22 (afternoon) — Ayush: new paper-collage style + free Kokoro voice
+- Ayush picked the paper-collage style and the Kokoro "Michael" voice for every video from 23 Dec, 2 a day. Kit and how-to: collage/GUIDE.md. Reference cases: 028 (v2) and 029.
+- Voice no longer costs credits, so ElevenLabs is not a limit any more.
+- Buffer's own error explains the missing second videos since 15 Dec: "maximum number of posts YouTube allows in a day (1)". The second daily upload needs another route or a Buffer upgrade; Ayush decides.
+- Compare 028/029 with 021-027 (avg view %, 15-30% drop) once Windsor has them: they are the first test of this style.
+
 ## 2026-12-22 — Buffer metrics + run notes
 - Buffer did post 027 spicy food (21 Dec 18:48 IST), so the one-entry queue works; 027 removed from the queue/media repo. But Buffer showed only 2 views for 027 at 01:22 IST (~6.5 h after posting) vs 026 carrots 1,111 and 025 hair/nails 1,018. Either Buffer's metrics lag or 027 didn't get the usual first push: check it on Windsor tomorrow before reading anything into it.
 - Windsor's YouTube quota was used up again at 10:40 IST, so no new avg view % and no retention read for 025-027 today.
