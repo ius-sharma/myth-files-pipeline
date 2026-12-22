@@ -1,5 +1,13 @@
 # Learnings (newest first)
 
+## 2026-12-22 — Buffer metrics + run notes
+- Buffer did post 027 spicy food (21 Dec 18:48 IST), so the one-entry queue works; 027 removed from the queue/media repo. But Buffer showed only 2 views for 027 at 01:22 IST (~6.5 h after posting) vs 026 carrots 1,111 and 025 hair/nails 1,018. Either Buffer's metrics lag or 027 didn't get the usual first push: check it on Windsor tomorrow before reading anything into it.
+- Windsor's YouTube quota was used up again at 10:40 IST, so no new avg view % and no retention read for 025-027 today.
+- Applied the 21 Dec retention change: 028's "But" line is a 7-word stakes beat ("isn't a kid anymore") with its own big reveal, and the voice's long pauses (> 0.55 s) were trimmed to ~0.38 s, which cut 2.0 s and pulled the turn to 5.0 s. Compare 028's 15-30% drop with 021-024's 28-33 points once its curve is in.
+- Topic: pets mirror (dog years), the family with the best retention (021 cats 75.7%).
+- Gemini still blocked (no GEMINI_API_KEY, host 403): Flash. Credits 1,205 before today, 028 cost 197, ~1,008 left to the 30 Dec reset (~5 cases).
+- Flash Cedric: 77 words with 3 digits = 29.5 s raw, but ~2 s of that was sentence pauses. Trimming pauses is cheaper than cutting words or atempo.
+
 ## 2026-12-21 — Windsor + Buffer metrics + retention + run notes
 - Windsor (last 14 d): 024 baby bird id L8WO_0BC-_0, 1,201 views, 62.5% avg view. Zack cases still 62-76% retention but every case stops at ~1.0-1.2k views; median ≈ 1,010, 5x ≈ 5,050: no remake due. Buffer: 025 hair/nails 1,012, 026 carrots 781 after ~3 h (20 Dec 16:23 UTC).
 - Buffer posted 026 (20 Dec 18:43 IST) but 027 (20 Dec 20:45) never became a post: the routine took one entry again even with the queue at 2. Per the queue rule, 027 re-slotted to 21 Dec 16:30 and no new case made today. Ayush still needs to fix the Buffer/Duet routine; until then the channel only gets 1 video every day at best.
