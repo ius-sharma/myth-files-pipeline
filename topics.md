@@ -41,7 +41,7 @@ Mark done as `- [x] … (case NNN)`.
 - [x] The five-second rule (case 029)
 - [ ] A dog's mouth is cleaner than a human's (pets mirror; check vet-school sources)
 - [x] One dog year = 7 human years (case 028)
-- [ ] Waking a sleepwalker is dangerous (sleep mirror; sleep foundation + NHS)
+- [x] Waking a sleepwalker is dangerous (case 030)
 - [ ] Eating late at night makes you gain weight (food habit; needs 2 sources that agree, drop if they split)
 - [ ] Feed a cold, starve a fever (body/kids; check before scripting)
 
