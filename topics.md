@@ -39,7 +39,7 @@ Mark done as `- [x] … (case NNN)`.
 - [ ] Sugar rots teeth by itself / brushing right after eating (check ADA first)
 - [x] Spicy food causes stomach ulcers (case 027)
 - [x] The five-second rule (case 029)
-- [ ] A dog's mouth is cleaner than a human's (pets mirror; check vet-school sources)
+- [x] A dog's mouth is cleaner than a human's (case 031)
 - [x] One dog year = 7 human years (case 028)
 - [x] Waking a sleepwalker is dangerous (case 030)
 - [ ] Eating late at night makes you gain weight (food habit; needs 2 sources that agree, drop if they split)

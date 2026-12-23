@@ -1,5 +1,13 @@
 # Learnings (newest first)
 
+
+## 2026-12-23 — run notes
+- Windsor YouTube analytics quota was used up again this morning, so no Windsor numbers and no retention reads (021-029 curves still pending). Buffer metrics (updated 22 Dec 23:34 UTC) instead.
+- First collage cases look good early: 028 dog years 1,025 views / 13 likes and 029 five-second rule 1,112 views in ~10-11 h. Older blueprint cases needed days to reach ~1,000-1,300 (024 1,281, 026 1,114, 025 1,018). Keep the collage style and pets/food/body mirror myths; proper 028+ vs 021-027 comparison from 24 Dec with view %.
+- 027 (spicy food) shows only 3 views in Buffer after 2 days, which doesn't fit the rest: check its real numbers in YouTube/Windsor when the quota allows (possible Buffer metric glitch or a stuck video).
+- Windsor's free plan allows 1 YouTube upload per day, counted by Pacific-time day (resets 13:30 IST). 029 went up 22 Dec 16:03 IST, which is the same PT day as this morning's 09:55 IST run, so 031 was refused. From tomorrow, the morning run's Windsor upload (always before 13:30 IST) lands on a new PT day each time, so it works if no other Windsor upload happens after 13:30 IST.
+- 031 is kept as the Windsor video for 24 Dec (publish_at must be changed to 24 Dec 21:15 IST), so tomorrow needs just 1 new case for Buffer.
+
 ## 2026-12-22 (afternoon) — Ayush: new paper-collage style + free Kokoro voice
 - Ayush picked the paper-collage style and the Kokoro "Michael" voice for every video from 23 Dec, 2 a day. Kit and how-to: collage/GUIDE.md. Reference cases: 028 (v2) and 029.
 - Voice no longer costs credits, so ElevenLabs is not a limit any more.

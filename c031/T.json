@@ -1,0 +1,48 @@
+{
+"h1": {
+"t": 0.05,
+"d": 5.044,
+"x": "If your dog Max licks your face, you've probably heard his mouth is cleaner than yours."
+},
+"h2": {
+"t": 5.394,
+"d": 1.089,
+"x": "But open it up."
+},
+"n1": {
+"t": 6.733,
+"d": 6.788,
+"x": "The American Kennel Club counts more than six hundred kinds of germs in a dog's mouth, about as many as in yours."
+},
+"d1": {
+"t": 13.821,
+"d": 4.199,
+"x": "They're just different, like a cousin of the germ that gives you gum disease."
+},
+"t1": {
+"t": 18.32,
+"d": 4.815,
+"x": "And Max's tongue has been in the bin, on the floor, even in the cat's litter box."
+},
+"m1": {
+"t": 23.455,
+"d": 1.384,
+"x": "Most of it won't hurt you."
+},
+"m2": {
+"t": 24.939,
+"d": 2.665,
+"x": "But a lick on a cut can let a rare nasty one in."
+},
+"e1": {
+"t": 27.944,
+"d": 2.644,
+"x": "So no, his mouth isn't cleaner than yours."
+},
+"e2": {
+"t": 30.738,
+"d": 1.676,
+"x": "It's just dirty in its own way."
+},
+"end": 32.763375
+}
