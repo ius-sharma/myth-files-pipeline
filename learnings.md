@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-24 — run notes
+- Windsor YouTube analytics quota used up again at ~09:50 IST (4th morning running), so no avg view % and no retention reads (021-031 curves still pending). If it keeps happening, the morning read should move to after 13:30 IST (quota resets midnight PT) or Ayush could check the quota use on Windsor.
+- Collage (028+) vs blueprint 021-027, views only (Buffer, 24 Dec 03:34 UTC): 028 dog years 1,087 and 029 five-second rule 1,130 after ~2 days, 030 sleepwalker 854 after ~15 h; blueprint 021-026 settled at ~1,000-1,280 (027 still a 3-view outlier). So far the collage style matches the old ceiling, not beats it; the avg view % comparison is still open until Windsor's quota allows.
+- 028 got 2 comments and 13 likes (best like count of the collage cases): pets stays a lead family.
+- Windsor upload of 031 went through at ~09:55 IST (new PT day), confirming the 1/day PT-day limit note from 23 Dec.
+- 032 (wet phone in rice) is the first phone/tech mirror myth: watch whether it beats the ~1k ceiling. detect.py needs real names and numbers (first draft 40 with none): put a brand/source name and 1-2 units in the voice when the facts allow.
+
 
 ## 2026-12-23 — run notes
 - Windsor YouTube analytics quota was used up again this morning, so no Windsor numbers and no retention reads (021-029 curves still pending). Buffer metrics (updated 22 Dec 23:34 UTC) instead.
