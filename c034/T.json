@@ -1,0 +1,53 @@
+{
+"h1": {
+"t": 0.05,
+"d": 4.968,
+"x": "If you pick up a toad in the garden, someone has probably warned you it'll give you warts."
+},
+"b1": {
+"t": 5.158,
+"d": 2.375,
+"x": "But those bumps on its back aren't warts at all."
+},
+"c0": {
+"t": 7.813,
+"d": 1.341,
+"x": "They're actually glands."
+},
+"c1": {
+"t": 9.304,
+"d": 4.804,
+"x": "When the toad feels in danger, they ooze a nasty liquid that can irritate your skin."
+},
+"c2": {
+"t": 14.389,
+"d": 1.557,
+"x": "Real warts are different."
+},
+"c3": {
+"t": 16.146,
+"d": 7.645,
+"x": "They come from a human virus that sneaks in through a tiny scrape when you touch someone's wart or share their towel, says the Mayo Clinic."
+},
+"d1": {
+"t": 24.072,
+"d": 5.721,
+"x": "Toads don't spread it, so the American Academy of Dermatology says you can't catch a wart from one."
+},
+"d2": {
+"t": 30.013,
+"d": 1.416,
+"x": "Not even if you kiss it."
+},
+"e1": {
+"t": 31.729,
+"d": 3.732,
+"x": "So hold that toad gently, put it back, and wash your hands."
+},
+"f1": {
+"t": 35.712,
+"d": 2.476,
+"x": "Just don't expect it to turn into a prince."
+},
+"end": 38.53729166666667
+}

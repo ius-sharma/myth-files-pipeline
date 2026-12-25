@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-25 — run notes
+- Windsor YouTube analytics quota used up again at ~09:45 IST (5th morning running), so still no avg view % and no retention reads (021-032 pending). Buffer metrics are stale too: 031/032 were last read minutes after posting (0 views), 028-030 not refreshed since 24 Dec 03:34 UTC. No new numbers to act on; kept pets/animal mirror myths.
+- Buffer did post 032 (24 Dec 19:03 IST) and 031 went public via Windsor 24 Dec 21:15 IST: both routes worked on the same day for the first time. 030 (sent 23 Dec 18:58 IST) cleaned out of the queue and media repo.
+- Topics: 033 cats and milk (pets lead family, Buffer 18:30) and 034 toads and warts (animal/body, Windsor 21:15). Both drawn fully as paper art (no fitting CC0 photos without a browser).
+- detect.py: Zack-style scripts with no names score ~38-62; naming the source in the voice (PDSA, Cats Protection, Mayo Clinic, American Academy of Dermatology) plus one 3-4-word line ("Real warts are different.") lifted them to 67-78 without adding numbers. 2-word lines are ignored by the burstiness check.
+- Topic backlog is nearly empty (cold weather, TV distance, sugar/teeth, eating late, feed a cold left, all weak or unverified): Sunday's review (27 Dec) must add new mass-appeal mirror myths.
+
 ## 2026-12-24 — run notes
 - Windsor YouTube analytics quota used up again at ~09:50 IST (4th morning running), so no avg view % and no retention reads (021-031 curves still pending). If it keeps happening, the morning read should move to after 13:30 IST (quota resets midnight PT) or Ayush could check the quota use on Windsor.
 - Collage (028+) vs blueprint 021-027, views only (Buffer, 24 Dec 03:34 UTC): 028 dog years 1,087 and 029 five-second rule 1,130 after ~2 days, 030 sleepwalker 854 after ~15 h; blueprint 021-026 settled at ~1,000-1,280 (027 still a 3-view outlier). So far the collage style matches the old ceiling, not beats it; the avg view % comparison is still open until Windsor's quota allows.
