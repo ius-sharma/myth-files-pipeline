@@ -43,6 +43,7 @@ Mark done as `- [x] … (case NNN)`.
 - [x] One dog year = 7 human years (case 028)
 - [x] Waking a sleepwalker is dangerous (case 030)
 - [x] Putting a wet phone in rice dries it (case 032)
+- [x] Milk is good for cats (case 033)
 - [ ] Eating late at night makes you gain weight (food habit; needs 2 sources that agree, drop if they split)
 - [ ] Feed a cold, starve a fever (body/kids; check before scripting)
 
