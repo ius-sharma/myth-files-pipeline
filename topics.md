@@ -45,6 +45,7 @@ Mark done as `- [x] … (case NNN)`.
 - [x] Putting a wet phone in rice dries it (case 032)
 - [x] Milk is good for cats (case 033)
 - [x] Touching a toad gives you warts (case 034)
+- [x] You swallow 8 spiders a year in your sleep (case 035)
 - [ ] Eating late at night makes you gain weight (food habit; needs 2 sources that agree, drop if they split)
 - [ ] Feed a cold, starve a fever (body/kids; check before scripting)
 
