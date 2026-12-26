@@ -1,0 +1,58 @@
+{
+"h1": {
+"t": 0.05,
+"d": 5.034,
+"x": "If you grab brown eggs at the shop, you probably think they're healthier than the white ones."
+},
+"b1": {
+"t": 5.284,
+"d": 2.175,
+"x": "But that brown is just a coat of paint."
+},
+"c1": {
+"t": 7.709,
+"d": 1.677,
+"x": "Every eggshell starts out white."
+},
+"c2": {
+"t": 9.566,
+"d": 6.807,
+"x": "Then, in the hen's shell gland, brown-egg breeds coat it with a brown pigment, say scientists at Texas A and M."
+},
+"c3": {
+"t": 16.623,
+"d": 3.199,
+"x": "Crack one open, and the inside of the shell is still white."
+},
+"d1": {
+"t": 20.072,
+"d": 1.449,
+"x": "The egg is the same too."
+},
+"d2": {
+"t": 21.64,
+"d": 6.108,
+"x": "The US Department of Agriculture says the nutrients in white and brown eggs aren't really different."
+},
+"e1": {
+"t": 27.998,
+"d": 2.095,
+"x": "So you're choosing the jacket, not the egg."
+},
+"f1": {
+"t": 30.393,
+"d": 3.544,
+"x": "Michigan State University has a clue for guessing the colour."
+},
+"f2": {
+"t": 34.087,
+"d": 1.251,
+"x": "Check the hen's ears."
+},
+"f3": {
+"t": 35.458,
+"d": 2.322,
+"x": "White earlobes usually mean white eggs."
+},
+"end": 38.12929166666667
+}

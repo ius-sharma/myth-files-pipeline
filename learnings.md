@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-26 — run notes
+- Windsor YouTube analytics quota used up again at ~09:40 IST (6th morning running): no avg view %, no retention reads (021-034 pending), and the 028+ vs 021-027 view % comparison is still open. Buffer metrics are stale (033/034 read minutes after posting, 0 views). The morning read keeps failing: tomorrow's Sunday review should try Windsor after 13:30 IST or ask Ayush to check what eats the quota.
+- Both routes worked again on 25 Dec: Buffer posted 033 at 19:08 IST, 034 went public via Windsor 21:15 IST. Cleaned 031 (Windsor-live 24 Dec) and 032 (Buffer 24 Dec) out of the queue/media repo; 033 stays in queue.json until it is 24 h old.
+- Topics: 035 spiders in your sleep (sleep/body mirror, Buffer 18:30) and 036 brown vs white eggs (food mirror, Windsor 21:15), both fresh mass-appeal myths outside the thin backlog. Both all paper art.
+- Windsor upload at 09:58 IST worked (last one 25 Dec 04:27 UTC = different PT day), id fL49Wpasi5o.
+- detect.py: an expert's full name ("Rod Crawford, the spider expert at the Burke Museum", "US Department of Agriculture") scores as specific, an acronym ("USDA") doesn't (57 -> 73). A 3-5-word line ("Every eggshell starts out white.", "Nothing to catch.") also fixes burstiness and saves ~2 s.
+
 ## 2026-12-25 — run notes
 - Windsor YouTube analytics quota used up again at ~09:45 IST (5th morning running), so still no avg view % and no retention reads (021-032 pending). Buffer metrics are stale too: 031/032 were last read minutes after posting (0 views), 028-030 not refreshed since 24 Dec 03:34 UTC. No new numbers to act on; kept pets/animal mirror myths.
 - Buffer did post 032 (24 Dec 19:03 IST) and 031 went public via Windsor 24 Dec 21:15 IST: both routes worked on the same day for the first time. 030 (sent 23 Dec 18:58 IST) cleaned out of the queue and media repo.
