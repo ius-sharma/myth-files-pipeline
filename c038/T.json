@@ -1,0 +1,53 @@
+{
+"h1": {
+"t": 0.05,
+"d": 5.465,
+"x": "If you were told to brush your hair a hundred times before bed, you probably still count the strokes."
+},
+"b1": {
+"t": 5.715,
+"d": 1.975,
+"x": "But all that brushing can wear it down."
+},
+"c1": {
+"t": 7.911,
+"d": 1.821,
+"x": "Your scalp makes a natural oil."
+},
+"c2": {
+"t": 9.852,
+"d": 4.688,
+"x": "A few gentle strokes carry it from the roots down to the ends, and that part's true."
+},
+"d1": {
+"t": 14.76,
+"d": 2.463,
+"x": "Then every extra stroke is just friction."
+},
+"d2": {
+"t": 17.373,
+"d": 4.013,
+"x": "The bristles tug and scrape, until the ends split and the strands snap."
+},
+"d3": {
+"t": 21.587,
+"d": 5.294,
+"x": "Over time, New York dermatologist Jody Levine says, it can even thin your hair."
+},
+"e1": {
+"t": 27.13,
+"d": 3.468,
+"x": "Wet hair's weaker still, so go gentle after a shower."
+},
+"f1": {
+"t": 30.849,
+"d": 5.192,
+"x": "The American Academy of Dermatology says hair never needs a hundred strokes."
+},
+"f2": {
+"t": 36.191,
+"d": 2.882,
+"x": "Brush it to style it. Then put the brush down."
+},
+"end": 39.37266666666667
+}
