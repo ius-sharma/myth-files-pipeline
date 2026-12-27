@@ -51,6 +51,11 @@ Mark done as `- [x] … (case NNN)`.
 - [x] Brushing your hair 100 strokes a day (case 038)
 - [ ] Eating late at night makes you gain weight (food habit; needs 2 sources that agree, drop if they split)
 - [ ] Feed a cold, starve a fever (body/kids; check before scripting)
+- [ ] Cats purr only when they're happy (pets; VCA says purring can also mean pain, fear or stress; find a 2nd source)
+- [ ] Dogs eat grass because they're sick (pets; check AKC + a vet school)
+- [ ] Coffee stunts your growth (kids/food; check Harvard Health + 1 more)
+- [ ] Bread is good for ducks (animals/habit; check RSPB / Canal & River Trust)
+- [ ] Washing your hair every day makes it fall out (hair family; check AAD + 1 more)
 
 ## Dropped (weekly review 13 Dec 2026: < 1x median)
 - Inventions & history (001 Watt 0.2x, 002 Edison 0.2x). Parked candidates: Newton's apple, Columbus flat Earth, Einstein failed maths, Napoleon short, Viking horns, "Let them eat cake", Taj Mahal hands, Bell telephone.

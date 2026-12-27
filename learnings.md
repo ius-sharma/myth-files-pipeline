@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-27 — run notes + weekly review
+- Windsor YouTube quota used up again at ~10:05 IST (7th morning running): no avg view %, retention (021-036 pending) or comments. Buffer metrics (26 Dec 12:30 UTC) instead. Weekly review: reviews/2026-12-27.md.
+- Every settled case 017-033 sits at ~1.0-1.2k views (median ~1,110, 5x ≈ 5,550): no remake due. Collage 028-033 median ~1,120 vs blueprint 021-026 ~1,137, so the style matches the old ceiling; route doesn't matter either (Windsor 029/031 1.1-1.2k). 034 toads showed only 91 views ~15 h after going public: re-check it before reading anything into it.
+- Both routes worked on 26 Dec (Buffer posted 035 at 19:13 IST, 036 public via Windsor 21:15 IST). Cleaned 033 (Buffer 25 Dec) and 034 (Windsor 25 Dec) out of the queue/media repo; 035 stays in queue.json until it's 24 h old.
+- Applied today: 037 wagging tail (pets, Buffer 18:30) and 038 100 brush strokes (hair family, Windsor 21:15, id gyvMz-pvnNM). Both still ran ~40 s; from tomorrow scripts are 30-35 s, max 9 lines (review change 1).
+- detect.py: a named expert with city and title ("New York dermatologist Jody Levine") took specificity to 100; "you"/contractions in the description fixed a low VOICE score (63 -> 73).
+
 ## 2026-12-26 — run notes
 - Windsor YouTube analytics quota used up again at ~09:40 IST (6th morning running): no avg view %, no retention reads (021-034 pending), and the 028+ vs 021-027 view % comparison is still open. Buffer metrics are stale (033/034 read minutes after posting, 0 views). The morning read keeps failing: tomorrow's Sunday review should try Windsor after 13:30 IST or ask Ayush to check what eats the quota.
 - Both routes worked again on 25 Dec: Buffer posted 033 at 19:08 IST, 034 went public via Windsor 21:15 IST. Cleaned 031 (Windsor-live 24 Dec) and 032 (Buffer 24 Dec) out of the queue/media repo; 033 stays in queue.json until it is 24 h old.
