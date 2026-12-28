@@ -1,0 +1,43 @@
+{
+"h1": {
+"t": 0.05,
+"d": 5.115,
+"x": "If you sneak a sip of your parents' coffee, someone probably warns you it'll stunt your growth."
+},
+"b1": {
+"t": 5.345,
+"d": 1.774,
+"x": "But that warning started as an ad."
+},
+"c1": {
+"t": 7.299,
+"d": 5.46,
+"x": "Over a hundred years ago, C. W. Post sold a coffee substitute called Postum."
+},
+"c2": {
+"t": 12.909,
+"d": 3.826,
+"x": "His ads said coffee held kids back, and he got rich bashing it."
+},
+"d1": {
+"t": 16.915,
+"d": 5.996,
+"x": "Old studies tied coffee to weak bones, but Harvard Health says those drinkers just drank less milk."
+},
+"d2": {
+"t": 23.091,
+"d": 5.194,
+"x": "Your height mostly comes from your genes. Cleveland Clinic says caffeine barely touches it."
+},
+"e1": {
+"t": 28.465,
+"d": 3.203,
+"x": "It can still mess up a kid's sleep, so skip it at bedtime."
+},
+"f1": {
+"t": 31.849,
+"d": 2.773,
+"x": "Coffee won't keep you short. It'll just keep you up."
+},
+"end": 34.922041666666665
+}

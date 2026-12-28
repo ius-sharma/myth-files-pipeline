@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-28 — run notes
+- Windsor YouTube quota used up again at ~09:45 IST (8th morning running): no avg view %, retention or comments. Buffer metrics (27 Dec 17:28 UTC) instead.
+- Buffer posts keep landing at ~1.1k: 035 spiders 1,128, 037 wagging tail 1,102 (~3.5 h after posting!), 033 1,108, 032 1,229. Windsor uploads are weaker lately: 034 toads only 114 views ~2.5 days after going public, 036 eggs 455 after ~1 day, 038 brushing 456 after ~2 h (029/031 had reached 1.1-1.2k). Watch whether the Windsor route (private + scheduled publish) is getting a smaller first push, or whether toads/eggs were just weak topics; if 038 also stalls below ~600, tell Ayush and consider swapping routes (stronger topic to Buffer).
+- Applied review change 1: both cases are 32-35 s with 8 lines (039 dogs eating grass 32.5 s, Buffer 18:30; 040 coffee stunts growth ~35 s, Windsor 21:15). Compare their numbers with the 38-40 s cases.
+- detect.py: naming a source in the voice (UC Davis, American Kennel Club, Harvard Health, Cleveland Clinic) took both scripts from 62-63 to 65-71 without adding numbers.
+- Cleaned 035 (Buffer 26 Dec) from queue/media and git-rm'd 036 (Windsor-live 26 Dec); 037 stays in queue.json until it is 24 h old.
+
 ## 2026-12-27 — run notes + weekly review
 - Windsor YouTube quota used up again at ~10:05 IST (7th morning running): no avg view %, retention (021-036 pending) or comments. Buffer metrics (26 Dec 12:30 UTC) instead. Weekly review: reviews/2026-12-27.md.
 - Every settled case 017-033 sits at ~1.0-1.2k views (median ~1,110, 5x ≈ 5,550): no remake due. Collage 028-033 median ~1,120 vs blueprint 021-026 ~1,137, so the style matches the old ceiling; route doesn't matter either (Windsor 029/031 1.1-1.2k). 034 toads showed only 91 views ~15 h after going public: re-check it before reading anything into it.

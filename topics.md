@@ -52,8 +52,8 @@ Mark done as `- [x] … (case NNN)`.
 - [ ] Eating late at night makes you gain weight (food habit; needs 2 sources that agree, drop if they split)
 - [ ] Feed a cold, starve a fever (body/kids; check before scripting)
 - [ ] Cats purr only when they're happy (pets; VCA says purring can also mean pain, fear or stress; find a 2nd source)
-- [ ] Dogs eat grass because they're sick (pets; check AKC + a vet school)
-- [ ] Coffee stunts your growth (kids/food; check Harvard Health + 1 more)
+- [x] Dogs eat grass because they're sick (case 039)
+- [x] Coffee stunts your growth (case 040)
 - [ ] Bread is good for ducks (animals/habit; check RSPB / Canal & River Trust)
 - [ ] Washing your hair every day makes it fall out (hair family; check AAD + 1 more)
 
