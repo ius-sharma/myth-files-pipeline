@@ -1,5 +1,14 @@
 # Learnings (newest first)
 
+## 2026-12-29 — run notes
+- Windsor YouTube analytics quota used up again at ~09:42 IST (9th morning running). Buffer metrics (28 Dec 22:53 UTC) instead.
+- Windsor route is NOT the problem: 038 brushing reached 1,160 views (Windsor) vs 037 wagging tail 1,166 (Buffer). The weak ones were topics: 034 toads 117, 036 eggs 551. So the ~1.1k ceiling holds on both routes; topic decides the floor.
+- First 30-35 s cases: 039 dogs/grass hit 1,014 views + 17 likes ~5 h after posting (fastest like count of the collage cases); 040 coffee 220 ~2 h after going public. Too early to say shorter beats longer; re-read both tomorrow.
+- Applied: 041 washing hair daily (hair family, lead family, Buffer 18:30, 33.4 s) and 042 cats purring (pets, 35.5 s). Both 9 voice lines.
+- Windsor upload of 042 failed at 09:58 IST with "Windsor's daily YouTube upload capacity is used up" (a Windsor-wide limit, not our 1/day team limit: our last upload was a different PT day). Not retried; 042 kept for tomorrow. Like the analytics quota, Windsor's shared YouTube capacity seems to run out before our morning run: if it repeats, the Windsor upload needs to run after 13:30 IST.
+- detect.py: a 3-word line ("Scarier, same hair.", "Cats Protection agrees.") plus one full expert name lifted both scripts from 51-55 to 91+.
+- Backlog is thin again (cold weather, TV distance, sugar/teeth, eating late, feed a cold, bread for ducks left): Sunday's review should add new pets/hair/body mirror myths.
+
 ## 2026-12-28 — run notes
 - Windsor YouTube quota used up again at ~09:45 IST (8th morning running): no avg view %, retention or comments. Buffer metrics (27 Dec 17:28 UTC) instead.
 - Buffer posts keep landing at ~1.1k: 035 spiders 1,128, 037 wagging tail 1,102 (~3.5 h after posting!), 033 1,108, 032 1,229. Windsor uploads are weaker lately: 034 toads only 114 views ~2.5 days after going public, 036 eggs 455 after ~1 day, 038 brushing 456 after ~2 h (029/031 had reached 1.1-1.2k). Watch whether the Windsor route (private + scheduled publish) is getting a smaller first push, or whether toads/eggs were just weak topics; if 038 also stalls below ~600, tell Ayush and consider swapping routes (stronger topic to Buffer).
