@@ -5,6 +5,14 @@ Goal: 10k subscribers by January 2027, and a channel median of 100k views per Sh
 
 > **STYLE CHANGE (Ayush, 22 Dec 2026), wins over anything older below:** every video uses the **paper-collage style** and the free **Kokoro "Michael"** voice. Read `collage/GUIDE.md` and follow it. The blueprint look, lib.mjs/render.mjs/seg.sh/mux.sh, Gemini TTS and ElevenLabs are retired. **2 videos a day.**
 
+> **JANUARY 2027 TEST PLAN (Ayush OK'd 29 Dec 2026), wins over older rules where they clash.** Problem: every case since mid-Dec stops at ~1.1k views. January = one experiment per week, split A/B inside each day (route doesn't change views: 037 Buffer 1,166 vs 038 Windsor 1,160). Topic families for the whole month: pets, phone/tech, hair, food ("mummy says" myths people send to family). No history or abstract science. Log every day in learnings.md which variant each video was.
+> - **30 Dec - 3 Jan: baseline.** No format change (30-35 s, collage, Zack script). Read analytics (avg view %, subs, retention) every day; note collage avg view % vs 021-027.
+> - **4 - 10 Jan: length.** Video A 20-25 s (≈ 55-65 words, max 7 lines, loop ending), video B 30-35 s.
+> - **11 - 17 Jan: end question.** Video A ends with one honest question to the viewer after the payoff (e.g. "Who in your house still believes this?"), video B without. This lifts the "No CTA" rule for A only that week; still no "follow/subscribe", no bait.
+> - **18 - 24 Jan: double the winners.** Part 2 / sibling of the 2 best cases so far (by views, then comments), mostly pets and phone/tech, using the winning length/ending.
+> - **25 - 31 Jan: full speed on the winning format.**
+> - **January targets:** at least one video 5k+ views, median 1.5k+, avg view % 70%+, 5+ comments per video. Sunday reviews compare A vs B with median views, avg view %, likes, comments.
+
 ## Non-negotiable rules
 1. **Info must never be wrong.** Every claim in a script needs at least 2 reputable sources (encyclopedia, museum, university, NASA/space agency, peer-reviewed or a major science outlet). If a detail can't be verified, cut it. Never state a number, date, place or quote from memory alone.
 2. **Must not look AI-generated or templated.** Each video gets its own hero drawing and scene layout. Rotate hook types. Never reuse a scene file unchanged.
