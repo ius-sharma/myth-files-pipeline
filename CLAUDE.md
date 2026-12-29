@@ -47,9 +47,10 @@ Examples: "When you get stitches, a doctor threads a needle through your wound a
 Worked example (approved by Ayush, 13 Dec 2026): "If your cat slips off a balcony, you probably think it'll land on its feet. In the air, it bends in the middle and twists its front half around first, then swings its back half to follow. But that takes time. From a short drop, it can hit the ground before it finishes turning. And from a high window, even a perfect landing can leave broken legs, a broken jaw and punctured lungs."
 
 ## Daily run (2 videos)
-**Uploads (Ayush, 22 Dec 2026):** 2 a day by two routes, because Buffer's free plan takes only 1 YouTube post a day.
-- **Video A → Buffer:** the only entry you put in queue.json for today. The Duet routine posts it (~18:30-19:00 IST).
-- **Video B → Windsor**, uploaded by this run: `youtube_upload_video`, account `150385`, the raw GitHub url, `privacy_status=private`, `publish_at` today 21:15 IST, `category_id=27`, `made_for_kids=false`. NEVER put B in queue.json (it would be posted twice). Max 1 Windsor upload a day; before uploading, check tracker.csv and the Windsor action history that this case isn't already up. If it fails, don't retry: keep the mp4, mark the row `NOT UPLOADED`, tell Ayush, use it as tomorrow's video.
+**Uploads (Ayush, 29 Dec 2026):** 2 a day by two routes. Buffer's free plan stopped automatic YouTube posting on 29 Dec, so queue.json and the Duet handoff are retired.
+- **Buffer reminder ("Notify Me"), 19:00 IST:** this run uploads the mp4 with `upload_asset` and calls `create_post` with `schedulingType=notification`. Ayush gets the reminder and posts it by hand. Max 1 a day. Tracker: `REMINDER (Buffer, Ayush posts)`; mark it live only once it's confirmed posted.
+- **Windsor, 21:15 IST:** `youtube_upload_video`, account `150385`, the raw GitHub url, `privacy_status=private`, `publish_at` today 21:15 IST, `category_id=27`, `made_for_kids=false`. Max 1 per Pacific-time day (starts 13:30 IST). Check tracker.csv and the Windsor action history first. If it fails, don't retry: keep the mp4, mark the row `NOT UPLOADED`, tell Ayush.
+- One case never goes to both routes.
 - An unposted video from an earlier day goes first; make only what is missing. Never more than 2 unposted videos.
 1. **Setup**: clone `ius-sharma/myth-files-pipeline` (this repo) and `ius-sharma/myth-files-media`, `npm install` here.
 2. **Learn from yesterday**: Windsor `get_data` (connector youtube) for the channel's videos over the last 7 days: `video, video_title, views, engaged_views, average_view_percentage, average_view_duration, likes, shares, comments, subscribers_gained`, plus `subscriber_count`. If Windsor's YouTube quota is used up (it has been every morning since 21 Dec; resets 13:30 IST), don't retry: read per-post numbers from Buffer (`list_posts` with `includeMetrics`). Write 3–5 concrete lines into `learnings.md` (date-stamped) and apply them today (hook style, topic type, length, publish time).
@@ -63,12 +64,12 @@ Worked example (approved by Ayush, 13 Dec 2026): "If your cat slips off a balcon
    - **Title (yt-package):** write 5 titles (≤ 100 chars, ending `#shorts`) in `cNNN/titles.txt`, run `python3 tools/yt/yt-package/title.py cNNN/titles.txt` and pick the best one that matches exactly what the video proves (clean growth: no clickbait the video doesn't deliver). Keep the subject inside the first 40 characters (mobile cut). Ignore its "no-number" flag when a number would make the title misleading. Shorts have no custom thumbnail, so don't pass `--thumb`. Record the score in `cNNN/script.md`.
    - No voice tags (Gemini reads plain text). Save the final script as `cNNN/script.md` with the hook score, beat-sheet result, detect score and the source list.
 6. **Voice, photos, scenes, stills, render**: steps 1–8 of `collage/GUIDE.md`. Save the final script and sources in `cNNN/script.md`.
-10. **Hand over**: copy `final.mp4` to myth-files-media as `case-NNN.mp4`, push. A goes into queue.json; B is uploaded with Windsor (see Uploads above).
+10. **Hand over**: copy `final.mp4` to myth-files-media as `case-NNN.mp4`, push. One goes to Buffer as a reminder, the other is uploaded with Windsor (see Uploads above).
 11. **Cleanup**: after a successful upload `git rm` the mp4 from myth-files-media and push.
 12. **Log**: append a row to `tracker.csv`, mark the topic done in `topics.md`, commit + push this repo (code, scene, sfx, words.json, script.md — no media).
 13. **Notify**: one push/short message in Hinglish: which cases, titles, publish times, anything that failed.
 
-**Publish slots (IST)**: A via Buffer ~18:30-19:00, B via Windsor 21:15 (changed 22 Dec); move them only when the data says so (note it in learnings.md).
+**Publish slots (IST)**: Buffer reminder 19:00, Windsor 21:15 (changed 29 Dec); move them only when the data says so (note it in learnings.md).
 
 ## Sunday extra: weekly review (senior social media manager)
 Pull the week's data (same fields + `traffic_source`, `subscribers_gained_channel` by date). Write `reviews/YYYY-MM-DD.md`: each case's views as a multiple of the channel median (list every ≥ 5× case to remake and every category < 1× to drop), a hook-family table (uses, median multiple), what worked, what didn't and why (hook, topic type, length, time), subscriber trend vs the 10k goal, and exactly 3 changes for next week — then apply them to this file / topics.md / the lib. Send Ayush a short summary.

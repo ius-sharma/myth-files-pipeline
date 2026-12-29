@@ -2,6 +2,8 @@
 
 ## 2026-12-29 (18:45 IST) — Buffer auto-posting to YouTube stopped
 - Duet never scheduled 041. Scheduling it by hand (Ayush's OK) was refused by Buffer: "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan." It still worked on 28 Dec. Until this changes, the queue.json route can't post anything. Not retried.
+- Ayush chose Buffer reminders (he posts by hand) + Windsor. 041 went up via Windsor at ~18:46 IST for 21:15 (SHaq7k1CJMA), so Windsor's upload capacity was there after the 13:30 IST reset. 042 is a Buffer reminder for 30 Dec 19:00 IST (post 6b33b28b83506ddaddbc0989).
+- That upload used the 29 Dec Pacific day: Windsor won't take another before 30 Dec 13:30 IST.
 
 ## 2026-12-29 (evening) — YouTube Studio numbers from Ayush (read 29 Dec ~17:20 IST)
 Channel, last 28 days: 29 subscribers (+25), 33.3K views, 18.4K engaged views, stayed to watch 56.8% / swiped 43.2%, 95% of Shorts traffic from the Shorts feed, 4.2% search.
