@@ -1,5 +1,8 @@
 # Learnings (newest first)
 
+## 2026-12-29 (18:45 IST) — Buffer auto-posting to YouTube stopped
+- Duet never scheduled 041. Scheduling it by hand (Ayush's OK) was refused by Buffer: "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan." It still worked on 28 Dec. Until this changes, the queue.json route can't post anything. Not retried.
+
 ## 2026-12-29 (evening) — YouTube Studio numbers from Ayush (read 29 Dec ~17:20 IST)
 Channel, last 28 days: 29 subscribers (+25), 33.3K views, 18.4K engaged views, stayed to watch 56.8% / swiped 43.2%, 95% of Shorts traffic from the Shorts feed, 4.2% search.
 case,views,avg_pct_viewed,avg_duration_s,stayed_pct,likes,comments,shares,subs
