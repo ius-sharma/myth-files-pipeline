@@ -1,5 +1,29 @@
 # Learnings (newest first)
 
+## 2026-12-29 (evening) — YouTube Studio numbers from Ayush (read 29 Dec ~17:20 IST)
+Channel, last 28 days: 29 subscribers (+25), 33.3K views, 18.4K engaged views, stayed to watch 56.8% / swiped 43.2%, 95% of Shorts traffic from the Shorts feed, 4.2% search.
+case,views,avg_pct_viewed,avg_duration_s,stayed_pct,likes,comments,shares,subs
+021,1098,75.6,21,52.8,20,0,0,0
+024,1286,63.4,17,65.2,17,0,0,0
+027,10,89.0,27,20.0,0,0,0,0
+028,1094,77.8,31,58.6,13,2,0,1
+029,1208,58.4,17,45.8,5,0,0,1
+030,1015,69.7,21,47.9,15,0,0,3
+031,1156,42.1,14,53.9,4,0,0,1
+032,1233,59.4,24,55.1,12,3,1,0
+033,1114,55.1,22,60.4,10,0,2,1
+034,117,36.0,14,32.6,2,0,0,0
+035,1134,59.2,23,67.2,9,0,0,1
+036,554,60.5,23,54.6,2,0,2,0
+037,1187,64.3,26,68.2,8,0,0,2
+038,1192,47.7,19,72.3,5,0,0,0
+039,1071,68.0,22,66.8,17,0,1,NA (new)
+040,605,44.6,16,68.0,10,0,0,NA (new)
+Retention (read off the graph, approx): 032 biggest drop ~4-5 s, ~29% at the end; 037 ~10 s, ~31% at the end; 034 ~5 s, ~5% at the end (44 engaged views only).
+- CORRECTION: "route doesn't change views" was too strong. Collage videos in the Buffer ~19:00 slot (7) have median 64% viewed and 12 likes; the Windsor ones (6, five of them at 21:15) 46% and 4.5 likes, and all three that stayed under 1k (034, 036, 040 still new) are Windsor 21:15. Topic, time and route are mixed up here, so the cause is unknown. A/B variants must therefore swap slots daily.
+- Among the 12 videos at ~1.0-1.3k, views don't follow % viewed or stayed-to-watch, so nothing here explains the ceiling yet.
+- 027 has no restriction, claim or warning in Studio: cause of its 10 views still unknown.
+
 ## 2026-12-29 — run notes
 - Windsor YouTube analytics quota used up again at ~09:42 IST (9th morning running). Buffer metrics (28 Dec 22:53 UTC) instead.
 - Windsor route is NOT the problem: 038 brushing reached 1,160 views (Windsor) vs 037 wagging tail 1,166 (Buffer). The weak ones were topics: 034 toads 117, 036 eggs 551. So the ~1.1k ceiling holds on both routes; topic decides the floor.
