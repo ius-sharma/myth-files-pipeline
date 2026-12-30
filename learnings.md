@@ -5,6 +5,8 @@
 - 041 washing hair: 678 views and 0 likes ~12 h after going public (Windsor 21:15). 040 coffee 893 views / 13 likes after ~1.5 days, 039 dogs/grass 1,072 / 17. So far the 30-35 s cases are not beating the 38-40 s ones (~1.1-1.2k): length alone doesn't break the ceiling.
 - Collage vs 021-027 avg view % (Studio, 29 Dec): collage 028-040 median 59.2% vs 021-027 75.6% (only 021/024/027 have data, 027 had 10 views). Collage looks lower, but the sample is tiny; re-check when Windsor answers.
 - Variants today (baseline week, no format change): 042 cats purr = Buffer reminder 19:00 (even date = test slot), 043 closing apps = Windsor 21:15 (control slot). 043 is the first phone/tech case since 032 rice (1,233, our best of the last weeks).
+- Windsor analytics DID answer after the 13:30 IST reset (first time in 10 days), but its per-video numbers lag ~2-3 days (039-041 missing). So: read Windsor analytics after 13:30 IST, not in the morning.
+- Retention 037 wagging tail (first collage curve, 40.7 s): 128% -> 30% at the end. Biggest cliff -4.9% at ~10 s, right after "It can also mean nerves, or even a warning." (the verdict is out by then); second slide at ~24-26 s ("a dog may bite you, even mid-wag"). Hook-area drops at 1 s and 5-6 s ("But a wag isn't a smile."). ONE change: keep the verdict back until the last line, which is exactly the 4-10 Jan test.
 - detect.py: naming the source in full ("Google's Android Open Source Project", "Apple Support") gave specificity 86 without numbers; a 3-word line ("Your battery pays.") lifted burstiness enough to pass.
 
 ## 2026-12-29 (18:45 IST) — Buffer auto-posting to YouTube stopped
