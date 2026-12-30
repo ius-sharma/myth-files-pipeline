@@ -1,5 +1,5 @@
 # Case 043 — Closing apps saves battery (paper collage, Kokoro am_michael)
-Route: Windsor, 30 Dec 21:15 IST (30 Dec is even, so the test slot is Buffer; this is the control/B slot. Baseline week 30 Dec-3 Jan: no format change, so both videos are the current style). Duration 32.5 s (voice 32.0 s), 9 voice lines. All paper art. Phone/tech family.
+Route: Windsor, 30 Dec 21:15 IST (uploaded 13:32 IST, id sSuUKPVyLVg) (30 Dec is even, so the test slot is Buffer; this is the control/B slot. Baseline week 30 Dec-3 Jan: no format change, so both videos are the current style). Duration 32.5 s (voice 32.0 s), 9 voice lines. All paper art. Phone/tech family.
 
 ## Script
 When your phone hits ten percent, you probably close every app you've got open to save it.
