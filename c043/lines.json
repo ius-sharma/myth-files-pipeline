@@ -1,0 +1,56 @@
+[
+[
+"h1",
+"When your phone hits ten percent, you probably close every app you've got open to save it.",
+0.18,
+1.06
+],
+[
+"b1",
+"But most were already asleep.",
+0.18,
+1.04
+],
+[
+"c1",
+"Leave an app, and your phone freezes it in place, like pausing a game.",
+0.15,
+1.06
+],
+[
+"d1",
+"Google's Android Open Source Project says frozen apps save battery, and pop back fast.",
+0.15,
+1.06
+],
+[
+"e1",
+"Swipe one away, and the phone must load it again from scratch.",
+0.12,
+1.06
+],
+[
+"e2",
+"That restart works the processor harder.",
+0.1,
+1.04
+],
+[
+"e3",
+"Your battery pays.",
+0.15,
+1.0
+],
+[
+"f1",
+"Apple Support says to close an app only if it stops responding.",
+0.18,
+1.04
+],
+[
+"g1",
+"So all that app closing was mostly a workout for your thumb.",
+0.3,
+1.02
+]
+]

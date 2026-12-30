@@ -56,6 +56,8 @@ Mark done as `- [x] … (case NNN)`.
 - [x] Coffee stunts your growth (case 040)
 - [ ] Bread is good for ducks (animals/habit; check RSPB / Canal & River Trust)
 - [x] Washing your hair every day makes it fall out (case 041)
+- [x] Closing apps saves battery (case 043; phone/tech)
+- [ ] Charging your phone overnight ruins the battery (phone/tech; check Apple optimized charging + a battery-science source)
 
 ## Dropped (weekly review 13 Dec 2026: < 1x median)
 - Inventions & history (001 Watt 0.2x, 002 Edison 0.2x). Parked candidates: Newton's apple, Columbus flat Earth, Einstein failed maths, Napoleon short, Viking horns, "Let them eat cake", Taj Mahal hands, Bell telephone.

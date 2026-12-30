@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2026-12-30 — run notes (January plan, baseline day 1)
+- Windsor YouTube analytics quota used up again (~13:00 IST, 10th day running): no avg view %, retention or comments. Buffer metrics (30 Dec 04:48 UTC) instead.
+- 041 washing hair: 678 views and 0 likes ~12 h after going public (Windsor 21:15). 040 coffee 893 views / 13 likes after ~1.5 days, 039 dogs/grass 1,072 / 17. So far the 30-35 s cases are not beating the 38-40 s ones (~1.1-1.2k): length alone doesn't break the ceiling.
+- Collage vs 021-027 avg view % (Studio, 29 Dec): collage 028-040 median 59.2% vs 021-027 75.6% (only 021/024/027 have data, 027 had 10 views). Collage looks lower, but the sample is tiny; re-check when Windsor answers.
+- Variants today (baseline week, no format change): 042 cats purr = Buffer reminder 19:00 (even date = test slot), 043 closing apps = Windsor 21:15 (control slot). 043 is the first phone/tech case since 032 rice (1,233, our best of the last weeks).
+- detect.py: naming the source in full ("Google's Android Open Source Project", "Apple Support") gave specificity 86 without numbers; a 3-word line ("Your battery pays.") lifted burstiness enough to pass.
+
 ## 2026-12-29 (18:45 IST) — Buffer auto-posting to YouTube stopped
 - Duet never scheduled 041. Scheduling it by hand (Ayush's OK) was refused by Buffer: "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan." It still worked on 28 Dec. Until this changes, the queue.json route can't post anything. Not retried.
 - Ayush chose Buffer reminders (he posts by hand) + Windsor. 041 went up via Windsor at ~18:46 IST for 21:15 (SHaq7k1CJMA), so Windsor's upload capacity was there after the 13:30 IST reset. 042 is a Buffer reminder for 30 Dec 19:00 IST (post 6b33b28b83506ddaddbc0989).

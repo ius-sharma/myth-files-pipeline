@@ -1,0 +1,9 @@
+When your phone hits ten percent, you probably close every app you've got open to save it.
+But most were already asleep.
+Leave an app, and your phone freezes it in place, like pausing a game.
+Google's Android Open Source Project says frozen apps save battery, and pop back fast.
+Swipe one away, and the phone must load it again from scratch.
+That restart works the processor harder.
+Your battery pays.
+Apple Support says to close an app only if it stops responding.
+So all that app closing was mostly a workout for your thumb.

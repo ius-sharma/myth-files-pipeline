@@ -1,0 +1,12 @@
+Closing all your apps doesn't save battery. When you leave an app, your phone parks it in memory and freezes it, so it uses almost no power while it waits. Google's Android Open Source Project says freezing cached apps gives significant battery savings and avoids a slow "cold start" when you come back. Swipe the app away and your phone has to load it again from scratch, which is extra work for the processor. Apple Support says you should close an app only if it's unresponsive.
+One exception: apps that keep working in the background (navigation, music, a video call) do use power, so check your Battery settings to see what's really draining it.
+
+Myth Files: busting the myths you learned in school. New case every day.
+
+Sources:
+- Apple Support, Close an app on your iPhone: https://support.apple.com/109359
+- Android Open Source Project (Google), Cached apps freezer: https://source.android.com/docs/core/perf/cached-apps-freezer
+- Android Developers, Overview of memory management: https://developer.android.com/topic/performance/memory-overview
+- TechRadar, Does swiping away apps save your phone's battery life?: https://www.techradar.com/phones/does-swiping-away-apps-actually-save-your-phones-battery-life-the-answer-isnt-what-you-think
+
+#shorts #mythbusting #phone #battery #techtips

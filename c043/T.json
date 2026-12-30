@@ -1,0 +1,48 @@
+{
+"h1": {
+"t": 0.05,
+"d": 4.958,
+"x": "When your phone hits ten percent, you probably close every app you've got open to save it."
+},
+"b1": {
+"t": 5.188,
+"d": 1.568,
+"x": "But most were already asleep."
+},
+"c1": {
+"t": 6.936,
+"d": 3.728,
+"x": "Leave an app, and your phone freezes it in place, like pausing a game."
+},
+"d1": {
+"t": 10.814,
+"d": 5.733,
+"x": "Google's Android Open Source Project says frozen apps save battery, and pop back fast."
+},
+"e1": {
+"t": 16.697,
+"d": 3.483,
+"x": "Swipe one away, and the phone must load it again from scratch."
+},
+"e2": {
+"t": 20.299,
+"d": 2.224,
+"x": "That restart works the processor harder."
+},
+"e3": {
+"t": 22.624,
+"d": 1.192,
+"x": "Your battery pays."
+},
+"f1": {
+"t": 23.966,
+"d": 3.996,
+"x": "Apple Support says to close an app only if it stops responding."
+},
+"g1": {
+"t": 28.142,
+"d": 3.602,
+"x": "So all that app closing was mostly a workout for your thumb."
+},
+"end": 32.043708333333335
+}
