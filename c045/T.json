@@ -1,0 +1,48 @@
+{
+"h1": {
+"t": 0.05,
+"d": 4.722,
+"x": "When you charge your phone overnight, you probably worry it's slowly killing the battery."
+},
+"b1": {
+"t": 4.952,
+"d": 2.306,
+"x": "But your phone already knows you're asleep."
+},
+"c1": {
+"t": 7.439,
+"d": 4.55,
+"x": "What really wears a battery down is sitting full for hours, especially when it's hot."
+},
+"d1": {
+"t": 12.139,
+"d": 4.263,
+"x": "So your iPhone learns your routine, and can wait at eighty percent overnight."
+},
+"e1": {
+"t": 16.551,
+"d": 3.155,
+"x": "Apple Support says it aims to be full right when you unplug."
+},
+"e2": {
+"t": 19.826,
+"d": 3.61,
+"x": "Google's Pixel phones top up about an hour before you unplug."
+},
+"f1": {
+"t": 23.586,
+"d": 1.489,
+"x": "The real enemy is heat."
+},
+"g1": {
+"t": 25.225,
+"d": 5.885,
+"x": "CQ University's Meena Jha says never tuck it under your pillow, where heat gets trapped."
+},
+"h2": {
+"t": 31.29,
+"d": 3.199,
+"x": "The charger was never the villain. Your pillow was."
+},
+"end": 34.789291666666664
+}

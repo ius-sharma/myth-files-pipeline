@@ -1,0 +1,11 @@
+Charging your phone overnight doesn't ruin the battery on a modern phone. What wears a lithium-ion battery down is spending long hours at a full charge, especially when it's hot. That's why iPhones have Optimized Battery Charging: Apple Support says it learns your routine, can hold charging at 80% when it expects a long charge, and aims to have the phone full when you unplug. Google's Pixel Adaptive Charging tops the phone up to 100% about an hour before you usually unplug.
+The real enemy is heat. CQUniversity's Meena Jha, writing in The Conversation, says don't tuck your phone under a pillow or bedding while it charges, because that traps heat. Keep it somewhere open, away from hot cars and direct sun.
+
+Myth Files: busting the myths you learned in school. New case every day.
+
+Sources:
+- Apple Support, About Charge Limit and Optimized Battery Charging on iPhone: https://support.apple.com/108055
+- Google Pixel Phone Help, Get the most life from your Pixel phone battery: https://support.google.com/pixelphone/answer/6090612
+- The Conversation (Meena Jha, CQUniversity), Is it safe to charge your phone overnight?: https://theconversation.com/is-it-safe-to-charge-your-phone-overnight-290434
+
+#shorts #mythbusting #phone #battery #techtips
