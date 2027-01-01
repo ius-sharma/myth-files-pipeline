@@ -1,5 +1,12 @@
 # Learnings (newest first)
 
+## 2027-01-01 — run notes (January plan, baseline day 3)
+- Windsor YouTube analytics quota used up again at ~09:50 IST: no avg view %, retention or comments. Buffer metrics (31 Dec 11:03 UTC) instead: 038 brushing 1,229 views, 039 dogs/grass 1,088 / 17 likes, 040 coffee 970 / 14, 041 washing hair 897 / 1, 043 closing apps 215 / 2 (only ~14 h old at that read). The ~1.1k ceiling still holds; 041 and 043 are trending under it.
+- 044 dry dog nose: Ayush posted the Buffer reminder at ~19:11 IST on 31 Dec (QN6wnxVrRh8). The reminder route works when he posts it.
+- 045 overnight charging never went to Windsor on 31 Dec: the morning run deferred it to "after 13:30 IST" and no run came back. Today's one try at 09:54 IST hit "Windsor's daily YouTube upload capacity is used up" again (3rd morning failure: 29 Dec, 1 Jan). The only Windsor uploads that worked (29 Dec 18:45, 30 Dec 13:32 IST) were after 13:30 IST. Morning runs can't upload to Windsor reliably; the Windsor upload needs a run after 13:30 IST, or Ayush posts it by hand.
+- Variants today: 046 microwave nutrients = Buffer reminder 19:00 (odd date = control/B slot), first food "mummy says" case of January. 045 (test/A slot) stays unposted.
+- detect.py: a 3-word sentence tucked inside a line ("Vitamin C especially.") plus one 18-word line took burstiness from 31 to 69 without adding a voice line.
+
 ## 2026-12-30 — run notes (January plan, baseline day 1)
 - Windsor YouTube analytics quota used up again (~13:00 IST, 10th day running): no avg view %, retention or comments. Buffer metrics (30 Dec 04:48 UTC) instead.
 - 041 washing hair: 678 views and 0 likes ~12 h after going public (Windsor 21:15). 040 coffee 893 views / 13 likes after ~1.5 days, 039 dogs/grass 1,072 / 17. So far the 30-35 s cases are not beating the 38-40 s ones (~1.1-1.2k): length alone doesn't break the ceiling.

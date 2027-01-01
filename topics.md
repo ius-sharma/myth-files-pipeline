@@ -59,6 +59,7 @@ Mark done as `- [x] … (case NNN)`.
 - [x] Closing apps saves battery (case 043; phone/tech)
 - [x] A warm, dry nose means a sick dog (case 044; pets)
 - [x] Charging your phone overnight ruins the battery (case 045; phone/tech)
+- [x] Microwaving food kills the nutrients (case 046; food, "mummy says")
 
 ## Dropped (weekly review 13 Dec 2026: < 1x median)
 - Inventions & history (001 Watt 0.2x, 002 Edison 0.2x). Parked candidates: Newton's apple, Columbus flat Earth, Einstein failed maths, Napoleon short, Viking horns, "Let them eat cake", Taj Mahal hands, Bell telephone.
